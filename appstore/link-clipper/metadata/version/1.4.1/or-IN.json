@@ -1,0 +1,8 @@
+{
+  "description": "Safariରେ ଯେକୌଣସି ପୃଷ୍ଠାର ଲିଙ୍କ୍ କପି କରନ୍ତୁ — ପରିଷ୍କାର କିମ୍ବା Markdown ପାଇଁ ପ୍ରସ୍ତୁତ।\n\nLink Clipper Mac ପାଇଁ ଏକ Safari ଏକ୍ସଟେନସନ ଯାହା ଚାଲୁଥିବା ପୃଷ୍ଠାକୁ ଲିଙ୍କ୍ ଭାବେ କପି କରେ। ଏହା ଟ୍ରାକିଂ ପାରାମିଟର ହଟାଏ, ପୃଷ୍ଠାର ଶୀର୍ଷକ ନିଏ ଏବଂ ଫଳାଫଳକୁ [ପୃଷ୍ଠାର ଶୀର୍ଷକ](https://example.com) ଭାବେ ପେଷ୍ଟ କରିପାରେ।\n\n• ଗୋଟିଏ କ୍ଲିକରେ ପରିଷ୍କାର URL କପି ହୁଏ\n• [ଶୀର୍ଷକ](url) ଭାବେ କପି କରିବାକୁ Option ଦବାଇ ରଖନ୍ତୁ (କିମ୍ବା ସର୍ଟକଟ୍ ବ୍ୟବହାର କରନ୍ତୁ)\n• utm_*, fbclid ଓ gclid ଭଳି ଟ୍ରାକିଂ ପାରାମିଟର ସ୍ୱୟଂଚାଳିତ ଭାବେ ହଟିଯାଏ\n• Safari ଟୁଲବାରରେ ଏକ ବଟନ୍ ଓ ଡାହାଣ-କ୍ଲିକ୍ ମେନୁରେ ଏକ ବିକଳ୍ପ\n• ଥରେ କିଣିବା: ସବସ୍କ୍ରିପସନ୍ ନାହିଁ, ଖାତା ନାହିଁ\n• ସବୁକିଛି ଆପଣଙ୍କ Macରେ; କୌଣସି ଡାଟା ସଂଗ୍ରହ ନାହିଁ\n\nଡେଭେଲପର, ଲେଖକ, ଛାତ୍ର ଏବଂ Notion, Obsidian, ଇମେଲ୍ କିମ୍ବା Markdown ଫାଇଲରେ ଲିଙ୍କ୍ ପେଷ୍ଟ କରୁଥିବା ସମସ୍ତଙ୍କ ପାଇଁ।\n\nmacOS 15 କିମ୍ବା ପରର ସଂସ୍କରଣ।\n\nବ୍ୟବହାର ସର୍ତ୍ତାବଳୀ (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nଗୋପନୀୟତା ନୀତି: https://amine2233.github.io/astro-applications/en/link-clipper/privacy/",
+  "keywords": "ଟ୍ରାକିଂ,ବାହାର କରନ୍ତୁ,କ୍ଲିପବୋର୍ଡ,ଲେଖା,ବ୍ରାଉଜର,markdown,ଟିପ୍ପଣୀ,ଏକ୍ସଟେନସନ,safari,ପୃଷ୍ଠା",
+  "marketingUrl": "https://amine2233.github.io/astro-applications/en/link-clipper/",
+  "promotionalText": "Safari ଟୁଲବାରରୁ ଯେକୌଣସି ପୃଷ୍ଠାକୁ ପରିଷ୍କାର ଲିଙ୍କ୍ କିମ୍ବା Markdown [ଶୀର୍ଷକ](url) ଭାବେ କପି କରନ୍ତୁ। ଟ୍ରାକିଂ ପାରାମିଟର ସ୍ୱୟଂଚାଳିତ ଭାବେ ହଟିଯାଏ।",
+  "supportUrl": "https://amine2233.github.io/astro-applications/en/link-clipper/help/",
+  "whatsNew": "ରକ୍ଷଣାବେକ୍ଷଣ ଅପଡେଟ୍: ବଗ୍ ଫିକ୍ସ ଓ ପ୍ରଦର୍ଶନ ସୁଧାର।"
+}

@@ -1,0 +1,8 @@
+{
+  "description": "Copia l'enllaç de qualsevol pàgina del Safari — net o llest per a Markdown.\n\nLink Clipper és una extensió del Safari per a Mac que copia la pàgina actual com a enllaç. Elimina els paràmetres de seguiment, agafa el títol de la pàgina i pot enganxar el resultat com a [Títol de la pàgina](https://example.com).\n\n• Un clic copia l'URL netejada\n• Mantén Option (o fes servir la drecera) per copiar com a [títol](url)\n• Els paràmetres de seguiment com utm_*, fbclid i gclid s'eliminen automàticament\n• Un botó a la barra del Safari i una opció al menú contextual\n• Compra única: sense subscripció ni compte\n• Tot passa al teu Mac; sense recollida de dades\n\nPer a desenvolupadors, escriptors, estudiants i tothom qui enganxa enllaços a Notion, Obsidian, correus o fitxers Markdown.\n\nmacOS 15 o posterior.\n\nCondicions d'ús (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPolítica de privadesa: https://amine2233.github.io/astro-applications/en/link-clipper/privacy/",
+  "keywords": "seguiment,eliminar,porta-retalls,text,web,navegador,markdown,notes,extensió,safari,pàgina",
+  "marketingUrl": "https://amine2233.github.io/astro-applications/en/link-clipper/",
+  "promotionalText": "Copia qualsevol pàgina com a enllaç net o en Markdown [títol](url) des de la barra del Safari. Els paràmetres de seguiment s'eliminen sols.",
+  "supportUrl": "https://amine2233.github.io/astro-applications/en/link-clipper/help/",
+  "whatsNew": "Actualització de manteniment: correccions i millores de rendiment."
+}

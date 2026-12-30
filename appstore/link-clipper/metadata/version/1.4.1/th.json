@@ -1,0 +1,8 @@
+{
+  "description": "คัดลอกลิงก์ของหน้าใดก็ได้ใน Safari — สะอาดหรือพร้อมสำหรับ Markdown\n\nLink Clipper เป็นส่วนขยาย Safari สำหรับ Mac ที่คัดลอกหน้าปัจจุบันเป็นลิงก์ลบพารามิเตอร์ติดตาม ดึงชื่อเรื่องของหน้า และวางผลลัพธ์เป็น [ชื่อเรื่องของหน้า](https://example.com) ได้\n\n• คลิกครั้งเดียวคัดลอก URL ที่ทำความสะอาดแล้ว\n• กด Option ค้างไว้ (หรือใช้ปุ่มลัด) เพื่อคัดลอกเป็น [ชื่อเรื่อง](url)\n• พารามิเตอร์ติดตามเช่น utm_*, fbclid และ gclid ถูกลบอัตโนมัติ\n• ปุ่มบนแถบเครื่องมือ Safari และรายการในเมนูคลิกขวา\n• ซื้อครั้งเดียว: ไม่มีสมาชิกรายเดือน ไม่มีบัญชี\n• ทุกอย่างเกิดขึ้นบน Mac ของคุณ ไม่มีการเก็บข้อมูล\n\nสำหรับนักพัฒนา นักเขียน นักศึกษา และทุกคนที่วางลิงก์ลงใน Notion, Obsidian, อีเมล หรือไฟล์ Markdown\n\nmacOS 15 หรือใหม่กว่า\n\nข้อกำหนดการใช้งาน (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nนโยบายความเป็นส่วนตัว: https://amine2233.github.io/astro-applications/en/link-clipper/privacy/",
+  "keywords": "ติดตาม,ลบ,คลิปบอร์ด,ข้อความ,เบราว์เซอร์,markdown,บันทึก,ส่วนขยาย,safari,หน้า",
+  "marketingUrl": "https://amine2233.github.io/astro-applications/en/link-clipper/",
+  "promotionalText": "คัดลอกหน้าใดก็ได้เป็นลิงก์สะอาดหรือ Markdown [ชื่อเรื่อง](url) จากแถบเครื่องมือ Safari พารามิเตอร์ติดตามจะถูกลบให้อัตโนมัติ",
+  "supportUrl": "https://amine2233.github.io/astro-applications/en/link-clipper/help/",
+  "whatsNew": "อัปเดตบำรุงรักษา: แก้ไขข้อบกพร่องและปรับปรุงประสิทธิภาพ"
+}

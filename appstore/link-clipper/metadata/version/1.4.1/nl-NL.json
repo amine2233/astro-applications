@@ -1,0 +1,8 @@
+{
+  "description": "Kopieer de link van elke pagina in Safari — schoon of direct klaar voor Markdown.\n\nLink Clipper is een Safari-extensie voor de Mac die de pagina waar je op staat als link kopieert. Hij verwijdert trackingparameters, pakt de paginatitel en kan het resultaat plakken als [Paginatitel](https://example.com).\n\nPLAIN OF MARKDOWN\n• Eén klik kopieert de opgeschoonde URL\n• Houd Option ingedrukt (of gebruik je sneltoets) om als [titel](url) te kopiëren\n• Kies Plain URL of Markdown als standaardformaat in de popover van de extensie\n\nSCHONE LINKS\n• Trackingparameters zoals utm_*, fbclid en gclid worden automatisch verwijderd\n• Niets in te stellen\n\nBLIJFT UIT DE WEG\n• Een knop in de Safari-werkbalk en een item in het rechtermuisknopmenu\n• Licht en snel\n• Eenmalige aankoop: geen abonnement, geen account\n\nPRIVÉ VAN OPZET\n• Alles gebeurt op je Mac\n• Geen gegevensverzameling\n\nVoor ontwikkelaars, schrijvers, studenten en iedereen die links plakt in Notion, Obsidian, e-mails of Markdown-bestanden.\n\nmacOS 15 of later.\n\nGebruiksvoorwaarden (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacybeleid: https://amine2233.github.io/astro-applications/en/link-clipper/privacy/",
+  "keywords": "tracking,verwijderen,plakken,opschonen,tekst,web,browser,markdown,notities,extensie,safari,pagina",
+  "marketingUrl": "https://amine2233.github.io/astro-applications/en/link-clipper/",
+  "promotionalText": "Kopieer elke pagina als schone link of als Markdown [titel](url) vanuit de Safari-werkbalk. Trackingparameters worden voor je verwijderd.",
+  "supportUrl": "https://amine2233.github.io/astro-applications/en/link-clipper/help/",
+  "whatsNew": "Onderhoudsupdate: foutoplossingen en prestatieverbeteringen."
+}

@@ -1,0 +1,8 @@
+{
+  "description": "Másold bármely Safari-oldal hivatkozását — tisztán vagy Markdownra készen.\n\nA Link Clipper egy Macre készült Safari-bővítmény, amely az aktuális oldalt linkként másolja. Eltávolítja a követési paramétereket, kiveszi az oldal címét, és az eredményt [Oldal címe](https://example.com) formában illeszti be.\n\n• Egy kattintás a megtisztított URL-t másolja\n• Tartsd nyomva az Option billentyűt (vagy használj gyorsbillentyűt) az [cím](url) formához\n• Az utm_*, fbclid és gclid követési paraméterek automatikusan törlődnek\n• Gomb a Safari eszköztárában és menüpont a jobb klikkes menüben\n• Egyszeri vásárlás: előfizetés és fiók nélkül\n• Minden a Mac gépeden történik; nincs adatgyűjtés\n\nFejlesztőknek, íróknak, diákoknak és mindenkinek, aki linkeket illeszt be Notionba, Obsidianba, e-mailekbe vagy Markdown-fájlokba.\n\nmacOS 15 vagy újabb.\n\nFelhasználási feltételek (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nAdatvédelmi irányelvek: https://amine2233.github.io/astro-applications/en/link-clipper/privacy/",
+  "keywords": "követés,eltávolítás,vágólap,szöveg,böngésző,markdown,jegyzetek,bővítmény,safari,oldal",
+  "marketingUrl": "https://amine2233.github.io/astro-applications/en/link-clipper/",
+  "promotionalText": "Másolj bármely oldalt tiszta linkként vagy Markdown [cím](url) formában a Safari eszköztárából. A követési paramétereket automatikusan eltávolítja.",
+  "supportUrl": "https://amine2233.github.io/astro-applications/en/link-clipper/help/",
+  "whatsNew": "Karbantartási frissítés: hibajavítások és teljesítményjavulás."
+}

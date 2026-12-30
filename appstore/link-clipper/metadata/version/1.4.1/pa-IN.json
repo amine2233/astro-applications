@@ -1,0 +1,8 @@
+{
+  "description": "Safari ਵਿੱਚ ਕਿਸੇ ਵੀ ਪੰਨੇ ਦਾ ਲਿੰਕ ਕਾਪੀ ਕਰੋ — ਸਾਫ਼ ਜਾਂ Markdown ਲਈ ਤਿਆਰ।\n\nLink Clipper Mac ਲਈ Safari ਐਕਸਟੈਂਸ਼ਨ ਹੈ ਜੋ ਮੌਜੂਦਾ ਪੰਨੇ ਨੂੰ ਲਿੰਕ ਵਜੋਂ ਕਾਪੀ ਕਰਦਾ ਹੈ। ਇਹ ਟਰੈਕਿੰਗ ਪੈਰਾਮੀਟਰ ਹਟਾਉਂਦਾ ਹੈ, ਪੰਨੇ ਦਾ ਸਿਰਲੇਖ ਲੈਂਦਾ ਹੈ ਅਤੇ ਨਤੀਜਾ [ਪੰਨੇ ਦਾ ਸਿਰਲੇਖ](https://example.com) ਵਜੋਂ ਪੇਸਟ ਕਰ ਸਕਦਾ ਹੈ।\n\n• ਇੱਕ ਕਲਿੱਕ ਨਾਲ ਸਾਫ਼ URL ਕਾਪੀ ਹੁੰਦਾ ਹੈ\n• [ਸਿਰਲੇਖ](url) ਵਜੋਂ ਕਾਪੀ ਕਰਨ ਲਈ Option ਦਬਾਈ ਰੱਖੋ (ਜਾਂ ਸ਼ਾਰਟਕੱਟ ਵਰਤੋ)\n• utm_*, fbclid ਅਤੇ gclid ਵਰਗੇ ਟਰੈਕਿੰਗ ਪੈਰਾਮੀਟਰ ਆਪਣੇ ਆਪ ਹਟ ਜਾਂਦੇ ਹਨ\n• Safari ਟੂਲਬਾਰ ਵਿੱਚ ਬਟਨ ਅਤੇ ਸੱਜੇ-ਕਲਿੱਕ ਮੀਨੂ ਵਿੱਚ ਇੱਕ ਚੋਣ\n• ਇੱਕ ਵਾਰ ਦੀ ਖਰੀਦ: ਨਾ ਸਬਸਕ੍ਰਿਪਸ਼ਨ, ਨਾ ਖਾਤਾ\n• ਸਭ ਕੁਝ ਤੁਹਾਡੇ Mac ਉੱਤੇ; ਕੋਈ ਡਾਟਾ ਸੰਗ੍ਰਹਿ ਨਹੀਂ\n\nਡਿਵੈਲਪਰਾਂ, ਲੇਖਕਾਂ, ਵਿਦਿਆਰਥੀਆਂ ਅਤੇ ਹਰ ਉਸ ਵਿਅਕਤੀ ਲਈ ਜੋ Notion, Obsidian, ਈਮੇਲ ਜਾਂ Markdown ਫਾਈਲਾਂ ਵਿੱਚ ਲਿੰਕ ਪੇਸਟ ਕਰਦਾ ਹੈ।\n\nmacOS 15 ਜਾਂ ਇਸ ਤੋਂ ਬਾਅਦ।\n\nਵਰਤੋਂ ਦੀਆਂ ਸ਼ਰਤਾਂ (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nਗੋਪਨੀਯਤਾ ਨੀਤੀ: https://amine2233.github.io/astro-applications/en/link-clipper/privacy/",
+  "keywords": "ਟਰੈਕਿੰਗ,ਹਟਾਓ,ਕਲਿੱਪਬੋਰਡ,ਟੈਕਸਟ,ਬ੍ਰਾਊਜ਼ਰ,markdown,ਨੋਟ,ਐਕਸਟੈਂਸ਼ਨ,safari,ਪੰਨਾ",
+  "marketingUrl": "https://amine2233.github.io/astro-applications/en/link-clipper/",
+  "promotionalText": "Safari ਟੂਲਬਾਰ ਤੋਂ ਕੋਈ ਵੀ ਪੰਨਾ ਸਾਫ਼ ਲਿੰਕ ਜਾਂ Markdown [ਸਿਰਲੇਖ](url) ਵਜੋਂ ਕਾਪੀ ਕਰੋ। ਟਰੈਕਿੰਗ ਪੈਰਾਮੀਟਰ ਆਪਣੇ ਆਪ ਹਟ ਜਾਂਦੇ ਹਨ।",
+  "supportUrl": "https://amine2233.github.io/astro-applications/en/link-clipper/help/",
+  "whatsNew": "ਰਖ-ਰਖਾਅ ਅਪਡੇਟ: ਬੱਗ ਫਿਕਸ ਅਤੇ ਪ੍ਰਦਰਸ਼ਨ ਸੁਧਾਰ।"
+}

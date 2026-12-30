@@ -1,0 +1,8 @@
+{
+  "description": "Kopieren Sie den Link jeder Seite in Safari – bereinigt oder direkt für Markdown.\n\nLink Clipper ist eine Safari-Erweiterung für den Mac, die die aktuelle Seite als Link kopiert. Sie entfernt Tracking-Parameter, übernimmt den Seitentitel und kann das Ergebnis als [Seitentitel](https://example.com) einfügen.\n\nPLAIN ODER MARKDOWN\n• Ein Klick kopiert die bereinigte URL\n• Option gedrückt halten (oder Ihren Kurzbefehl nutzen), um als [Titel](URL) zu kopieren\n• Wählen Sie im Popover der Erweiterung Plain URL oder Markdown als Standard\n\nSAUBERE LINKS\n• Tracking-Parameter wie utm_*, fbclid und gclid werden automatisch entfernt\n• Nichts zu konfigurieren\n\nUNTERSTÜTZT NEBENBEI\n• Ein Safari-Symbolleisten-Button und ein Eintrag im Kontextmenü\n• Leicht und schnell\n• Einmalkauf: kein Abo, kein Konto\n\nPRIVAT GEDACHT\n• Alles passiert auf Ihrem Mac\n• Keine Datenerfassung\n\nFür Entwickler, Autoren, Studierende und alle, die Links in Notion, Obsidian, E-Mails oder Markdown-Dateien einfügen.\n\nmacOS 15 oder neuer.\n\nNutzungsbedingungen (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nDatenschutzerklärung: https://amine2233.github.io/astro-applications/en/link-clipper/privacy/",
+  "keywords": "tracking,entfernen,zwischenablage,bereinigen,seite,titel,text,web,browser,markdown,notizen",
+  "marketingUrl": "https://amine2233.github.io/astro-applications/en/link-clipper/",
+  "promotionalText": "Kopieren Sie jede Seite als sauberen Link oder als Markdown [Titel](URL) direkt aus der Safari-Symbolleiste. Tracking-Parameter werden entfernt.",
+  "supportUrl": "https://amine2233.github.io/astro-applications/en/link-clipper/help/",
+  "whatsNew": "Wartungsupdate: Fehlerbehebungen und Leistungsverbesserungen."
+}

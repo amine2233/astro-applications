@@ -1,0 +1,8 @@
+{
+  "keywords": "tracking,utm,remove,clipboard,cleaner,page,title,plain,web,browser,format,notes,md,text,writing",
+  "promotionalText": "Copy any page as a clean link or as Markdown [title](url) from the Safari toolbar. Tracking parameters are removed for you.",
+  "whatsNew": "Maintenance update: bug fixes and performance improvements.",
+  "description": "Copy the link of any page in Safari — clean, or ready for Markdown.\n\nLink Clipper is a Safari extension for Mac that copies the page you are on as a link. It removes tracking parameters, grabs the page title for you, and can paste the result as [Page title](https://example.com).\n\nPLAIN OR MARKDOWN\n• One click copies the cleaned-up URL\n• Hold Option (or use your shortcut) to copy as [title](url)\n• Pick Plain URL or Markdown as the default format in the extension popover\n\nCLEAN LINKS\n• Tracking parameters like utm_*, fbclid and gclid are stripped automatically\n• Nothing to configure\n\nSTAYS OUT OF THE WAY\n• A Safari toolbar button and an item in the right-click menu\n• Lightweight and fast\n• One-time purchase: no subscription, no account\n\nPRIVATE BY DESIGN\n• Everything happens on your Mac\n• No data collection\n\nMade for developers, writers, students and anyone who pastes links into Notion, Obsidian, emails or Markdown files.\n\nmacOS 15 or later.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy Policy: https://amine2233.github.io/astro-applications/en/link-clipper/privacy/",
+  "marketingUrl": "https://amine2233.github.io/astro-applications/en/link-clipper/",
+  "supportUrl": "https://amine2233.github.io/astro-applications/en/link-clipper/help/"
+}

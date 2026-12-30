@@ -1,0 +1,8 @@
+{
+  "description": "העתיקו את הקישור של כל דף ב-Safari — נקי או מוכן ל-Markdown.\n\nLink Clipper היא תוספת ל-Safari ב-Mac שמעתיקה את הדף הנוכחי כקישור. היא מסירה פרמטרי מעקב, לוקחת את כותרת הדף, ויכולה להדביק את התוצאה כ[כותרת הדף](https://example.com).\n\n• קליק אחד מעתיק את הכתובת הנקייה\n• החזיקו Option (או השתמשו בקיצור) כדי להעתיק כ[כותרת](url)\n• פרמטרי מעקב כמו utm_*, fbclid ו-gclid מוסרים אוטומטית\n• כפתור בסרגל Safari ופריט בתפריט הלחצן הימני\n• רכישה חד-פעמית: בלי מנוי ובלי חשבון\n• הכול קורה ב-Mac שלכם; ללא איסוף מידע\n\nלמפתחים, כותבים, סטודנטים וכל מי שמדביק קישורים ב-Notion, Obsidian, אימיילים או קובצי Markdown.\n\nmacOS 15 ואילך.\n\nתנאי שימוש (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nמדיניות פרטיות: https://amine2233.github.io/astro-applications/en/link-clipper/privacy/",
+  "keywords": "מעקב,הסרה,לוח,טקסט,דפדפן,markdown,הערות,תוסף,safari,עמוד",
+  "marketingUrl": "https://amine2233.github.io/astro-applications/en/link-clipper/",
+  "promotionalText": "העתיקו כל דף כקישור נקי או כ-Markdown [כותרת](url) מסרגל הכלים של Safari. פרמטרי מעקב מוסרים אוטומטית.",
+  "supportUrl": "https://amine2233.github.io/astro-applications/en/link-clipper/help/",
+  "whatsNew": "עדכון תחזוקה: תיקוני באגים ושיפור ביצועים."
+}

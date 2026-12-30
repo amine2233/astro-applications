@@ -1,0 +1,8 @@
+{
+  "description": "Kopiuj link dowolnej strony w Safari — czysty lub gotowy do Markdowna.\n\nLink Clipper to rozszerzenie Safari na Maca, które kopiuje bieżącą stronę jako link. Usuwa parametry śledzące, pobiera tytuł strony i może wkleić wynik jako [Tytuł strony](https://example.com).\n\nZWYKŁY LINK LUB MARKDOWN\n• Jedno kliknięcie kopiuje oczyszczony adres URL\n• Przytrzymaj Option (lub użyj skrótu), aby skopiować jako [tytuł](url)\n• Wybierz URL lub Markdown jako domyślny format w oknie rozszerzenia\n\nCZYSTE LINKI\n• Parametry śledzące, takie jak utm_*, fbclid i gclid, są usuwane automatycznie\n• Nic nie trzeba konfigurować\n\nNIE PRZESZKADZA\n• Przycisk na pasku Safari i pozycja w menu kontekstowym\n• Lekkie i szybkie\n• Jednorazowy zakup: bez subskrypcji, bez konta\n\nPRYWATNE ZAŁOŻENIE\n• Wszystko dzieje się na Twoim Macu\n• Brak zbierania danych\n\nDla programistów, autorów, studentów i wszystkich, którzy wklejają linki do Notion, Obsidiana, maili lub plików Markdown.\n\nmacOS 15 lub nowszy.\n\nWarunki korzystania (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPolityka prywatności: https://amine2233.github.io/astro-applications/en/link-clipper/privacy/",
+  "keywords": "śledzenie,usuwanie,schowek,tekst,przeglądarka,markdown,notatki,rozszerzenie,strona,czyścić",
+  "marketingUrl": "https://amine2233.github.io/astro-applications/en/link-clipper/",
+  "promotionalText": "Kopiuj dowolną stronę jako czysty link lub jako Markdown [tytuł](url) z paska Safari. Parametry śledzące są usuwane automatycznie.",
+  "supportUrl": "https://amine2233.github.io/astro-applications/en/link-clipper/help/",
+  "whatsNew": "Aktualizacja konserwacyjna: poprawki błędów i wydajności."
+}

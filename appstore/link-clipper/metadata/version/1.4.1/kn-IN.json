@@ -1,0 +1,8 @@
+{
+  "description": "Safariನಲ್ಲಿ ಯಾವುದೇ ಪುಟದ ಲಿಂಕ್ ನಕಲಿಸಿ — ಸ್ವಚ್ಛ ಅಥವಾ Markdown‌ಗೆ ಸಿದ್ಧ.\n\nLink Clipper Macಗಾಗಿ Safari ವಿಸ್ತರಣೆಯಾಗಿದ್ದು, ಪ್ರಸ್ತುತ ಪುಟವನ್ನು ಲಿಂಕ್ ಆಗಿ ನಕಲಿಸುತ್ತದೆ. ಇದು ಟ್ರ್ಯಾಕಿಂಗ್ ಪ್ಯಾರಾಮೀಟರ್‌ಗಳನ್ನು ತೆಗೆದುಹಾಕುತ್ತದೆ, ಪುಟದ ಶೀರ್ಷಿಕೆ ತೆಗೆದುಕೊಳ್ಳುತ್ತದೆ ಮತ್ತು ಫಲಿತಾಂಶವನ್ನು [ಪುಟದ ಶೀರ್ಷಿಕೆ](https://example.com) ಆಗಿ ಅಂಟಿಸಬಹುದು.\n\n• ಒಂದೇ ಕ್ಲಿಕ್‌ನಲ್ಲಿ ಸ್ವಚ್ಛ URL ನಕಲು\n• [ಶೀರ್ಷಿಕೆ](url) ಆಗಿ ನಕಲಿಸಲು Option ಒತ್ತಿ ಹಿಡಿಯಿರಿ (ಅಥವಾ ಶಾರ್ಟ್‌ಕಟ್ ಬಳಸಿ)\n• utm_*, fbclid ಮತ್ತು gclid ನಂತಹ ಟ್ರ್ಯಾಕಿಂಗ್ ಪ್ಯಾರಾಮೀಟರ್‌ಗಳು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ತೆಗೆದುಹಾಕಲಾಗುತ್ತವೆ\n• Safari ಟೂಲ್‌ಬಾರ್‌ನಲ್ಲಿ ಬಟನ್ ಮತ್ತು ಬಲ-ಕ್ಲಿಕ್ ಮೆನುವಿನಲ್ಲಿ ಐಟಂ\n• ಒಮ್ಮೆ ಖರೀದಿ: ಚಂದಾದಾರಿಕೆ ಇಲ್ಲ, ಖಾತೆ ಇಲ್ಲ\n• ಎಲ್ಲವೂ ನಿಮ್ಮ Macನಲ್ಲಿ; ಡೇಟಾ ಸಂಗ್ರಹವಿಲ್ಲ\n\nಡೆವಲಪರ್‌ಗಳು, ಲೇಖಕರು, ವಿದ್ಯಾರ್ಥಿಗಳು ಮತ್ತು Notion, Obsidian, ಇಮೇಲ್ ಅಥವಾ Markdown ಫೈಲ್‌ಗಳಲ್ಲಿ ಲಿಂಕ್ ಅಂಟಿಸುವ ಎಲ್ಲರಿಗಾಗಿ.\n\nmacOS 15 ಅಥವಾ ನಂತರ.\n\nಬಳಕೆಯ ನಿಯಮಗಳು (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nಗೋಪ್ಯತಾ ನೀತಿ: https://amine2233.github.io/astro-applications/en/link-clipper/privacy/",
+  "keywords": "ಟ್ರ್ಯಾಕಿಂಗ್,ತೆಗೆದುಹಾಕಿ,ಕ್ಲಿಪ್‌ಬೋರ್ಡ್,ಪಠ್ಯ,ಬ್ರೌಸರ್,markdown,ಟಿಪ್ಪಣಿ,ವಿಸ್ತರಣೆ,safari,ಪುಟ",
+  "marketingUrl": "https://amine2233.github.io/astro-applications/en/link-clipper/",
+  "promotionalText": "Safari ಟೂಲ್‌ಬಾರ್‌ನಿಂದ ಯಾವುದೇ ಪುಟವನ್ನು ಸ್ವಚ್ಛ ಲಿಂಕ್ ಅಥವಾ Markdown [ಶೀರ್ಷಿಕೆ](url) ಆಗಿ ನಕಲಿಸಿ. ಟ್ರ್ಯಾಕಿಂಗ್ ಪ್ಯಾರಾಮೀಟರ್‌ಗಳು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ತೆಗೆದುಹಾಕಲಾಗುತ್ತವೆ.",
+  "supportUrl": "https://amine2233.github.io/astro-applications/en/link-clipper/help/",
+  "whatsNew": "ನಿರ್ವಹಣಾ ನವೀಕರಣ: ಬಗ್ ಪರಿಹಾರ ಮತ್ತು ಕಾರ್ಯಕ್ಷಮತೆ ಸುಧಾರಣೆ."
+}

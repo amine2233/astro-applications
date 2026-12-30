@@ -1,0 +1,8 @@
+{
+  "description": "انسخ رابط أي صفحة في Safari — نظيفًا أو جاهزًا لـ Markdown.\n\nLink Clipper إضافة لـ Safari على Mac تنسخ الصفحة الحالية كرابط. تزيل معاملات التتبع، وتجلب عنوان الصفحة، ويمكنها لصق النتيجة بالصيغة [عنوان الصفحة](https://example.com).\n\nرابط عادي أو Markdown\n• نقرة واحدة تنسخ الرابط المنظّف\n• اضغط Option (أو استخدم اختصارك) للنسخ بصيغة [العنوان](url)\n• اختر الرابط العادي أو Markdown كصيغة افتراضية في نافذة الإضافة\n\nروابط نظيفة\n• تُزال معاملات التتبع مثل utm_* وfbclid وgclid تلقائيًا\n• لا شيء للإعداد\n\nلا يعترض طريقك\n• زر في شريط أدوات Safari وعنصر في قائمة النقر الأيمن\n• خفيفة وسريعة\n• شراء لمرة واحدة: بلا اشتراك وبلا حساب\n\nالخصوصية أساس التصميم\n• كل شيء يحدث على Mac الخاص بك\n• لا جمع للبيانات\n\nللمطورين والكتّاب والطلاب وكل من يلصق الروابط في Notion أو Obsidian أو رسائل البريد أو ملفات Markdown.\n\nmacOS 15 أو أحدث.\n\nشروط الاستخدام (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nسياسة الخصوصية: https://amine2233.github.io/astro-applications/en/link-clipper/privacy/",
+  "keywords": "تتبع,إزالة,حافظة,نص,متصفح,markdown,ملاحظات,إضافة,safari,صفحة,تنظيف,url,حفظ,مشاركة,notion",
+  "marketingUrl": "https://amine2233.github.io/astro-applications/en/link-clipper/",
+  "promotionalText": "انسخ أي صفحة كرابط نظيف أو بصيغة Markdown [العنوان](url) من شريط أدوات Safari. تُزال معاملات التتبع تلقائيًا.",
+  "supportUrl": "https://amine2233.github.io/astro-applications/en/link-clipper/help/",
+  "whatsNew": "تحديث صيانة: إصلاحات وتحسينات في الأداء."
+}

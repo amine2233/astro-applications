@@ -1,0 +1,8 @@
+{
+  "description": "Αντιγράψτε τον σύνδεσμο οποιασδήποτε σελίδας στο Safari — καθαρό ή έτοιμο για Markdown.\n\nΤο Link Clipper είναι μια επέκταση Safari για Mac που αντιγράφει τη σελίδα στην οποία βρίσκεστε ως σύνδεσμο. Αφαιρεί τις παραμέτρους παρακολούθησης, παίρνει τον τίτλο της σελίδας και μπορεί να επικολλήσει το αποτέλεσμα ως [Τίτλος σελίδας](https://example.com).\n\n• Ένα κλικ αντιγράφει το καθαρό URL\n• Κρατήστε Option (ή χρησιμοποιήστε τη συντόμευσή σας) για αντιγραφή ως [τίτλος](url)\n• Οι παράμετροι όπως utm_*, fbclid και gclid αφαιρούνται αυτόματα\n• Κουμπί στη γραμμή του Safari και επιλογή στο μενού δεξιού κλικ\n• Αγορά μία φορά: χωρίς συνδρομή, χωρίς λογαριασμό\n• Όλα γίνονται στον Mac σας· καμία συλλογή δεδομένων\n\nΓια προγραμματιστές, συγγραφείς, φοιτητές και όποιον επικολλά συνδέσμους στο Notion, το Obsidian, σε email ή αρχεία Markdown.\n\nmacOS 15 ή νεότερο.\n\nΌροι χρήσης (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nΠολιτική απορρήτου: https://amine2233.github.io/astro-applications/en/link-clipper/privacy/",
+  "keywords": "tracking,αφαίρεση,πρόχειρο,κείμενο,πρόγραμμα περιήγησης,markdown,σημειώσεις,επέκταση,safari,σελίδα",
+  "marketingUrl": "https://amine2233.github.io/astro-applications/en/link-clipper/",
+  "promotionalText": "Αντιγράψτε οποιαδήποτε σελίδα ως καθαρό σύνδεσμο ή ως Markdown [τίτλος](url) από τη γραμμή εργαλείων του Safari. Οι παράμετροι παρακολούθησης αφαιρούνται.",
+  "supportUrl": "https://amine2233.github.io/astro-applications/en/link-clipper/help/",
+  "whatsNew": "Ενημέρωση συντήρησης: διορθώσεις σφαλμάτων και βελτιώσεις απόδοσης."
+}

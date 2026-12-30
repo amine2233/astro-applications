@@ -1,0 +1,8 @@
+{
+  "description": "Safariのどのページでも、リンクをきれいな形またはMarkdown向けにコピー。\n\nLink Clipperは、開いているページをリンクとしてコピーするMac用Safari拡張機能です。追跡パラメータを削除し、ページのタイトルを取得して、[ページタイトル](https://example.com)の形で貼り付けられます。\n\nプレーンまたはMarkdown\n• ワンクリックできれいなURLをコピー\n• Optionキーを押しながら（またはショートカットで）[タイトル](url)としてコピー\n• 拡張機能のポップオーバーで既定の形式をURLまたはMarkdownから選択\n\nきれいなリンク\n• utm_*、fbclid、gclidなどの追跡パラメータを自動で削除\n• 設定は不要\n\n邪魔をしない\n• Safariのツールバーボタンと右クリックメニュー\n• 軽くて速い\n• 買い切り：サブスクリプションなし、アカウント不要\n\nプライバシー重視の設計\n• すべてMac上で処理\n• データ収集なし\n\n開発者、ライター、学生、そしてNotionやObsidian、メール、Markdownファイルにリンクを貼るすべての人に。\n\nmacOS 15以降。\n\n利用規約（EULA）: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nプライバシーポリシー: https://amine2233.github.io/astro-applications/en/link-clipper/privacy/",
+  "keywords": "トラッキング,除去,クリップボード,本文,ブラウザ,markdown,メモ,拡張機能,safari,ページ,url,保存,共有,notion,obsidian",
+  "marketingUrl": "https://amine2233.github.io/astro-applications/en/link-clipper/",
+  "promotionalText": "Safariのツールバーから、どんなページもきれいなリンクやMarkdownの[タイトル](url)としてコピー。追跡パラメータは自動で削除されます。",
+  "supportUrl": "https://amine2233.github.io/astro-applications/en/link-clipper/help/",
+  "whatsNew": "メンテナンス更新：不具合の修正とパフォーマンスの改善。"
+}

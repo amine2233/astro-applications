@@ -1,0 +1,8 @@
+{
+  "description": "Safari میں کسی بھی صفحے کا لنک کاپی کریں — صاف یا Markdown کے لیے تیار۔\n\nLink Clipper Mac کے لیے Safari ایکسٹینشن ہے جو موجودہ صفحے کو لنک کے طور پر کاپی کرتا ہے۔ یہ ٹریکنگ پیرامیٹرز ہٹاتا ہے، صفحے کا عنوان لیتا ہے اور نتیجہ [صفحے کا عنوان](https://example.com) کے طور پر پیسٹ کر سکتا ہے۔\n\n• ایک کلک میں صاف URL کاپی ہوتا ہے\n• [عنوان](url) کے طور پر کاپی کرنے کے لیے Option دبائے رکھیں (یا شارٹ کٹ استعمال کریں)\n• utm_*, fbclid اور gclid جیسے ٹریکنگ پیرامیٹرز خودکار طور پر ہٹ جاتے ہیں\n• Safari ٹول بار میں بٹن اور رائٹ کلک مینو میں ایک آپشن\n• ایک بار کی خریداری: نہ سبسکرپشن، نہ اکاؤنٹ\n• سب کچھ آپ کے Mac پر؛ کوئی ڈیٹا جمع نہیں\n\nڈویلپرز، مصنفین، طلباء اور ہر اس شخص کے لیے جو Notion، Obsidian، ای میل یا Markdown فائلوں میں لنکس پیسٹ کرتا ہے۔\n\nmacOS 15 یا اس کے بعد۔\n\nشرائط استعمال (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nپرائیویسی پالیسی: https://amine2233.github.io/astro-applications/en/link-clipper/privacy/",
+  "keywords": "ٹریکنگ,ہٹائیں,کلپ بورڈ,متن,براؤزر,markdown,نوٹس,ایکسٹینشن,safari,صفحہ",
+  "marketingUrl": "https://amine2233.github.io/astro-applications/en/link-clipper/",
+  "promotionalText": "Safari ٹول بار سے کسی بھی صفحے کو صاف لنک یا Markdown [عنوان](url) کے طور پر کاپی کریں۔ ٹریکنگ پیرامیٹرز خودکار طور پر ہٹ جاتے ہیں۔",
+  "supportUrl": "https://amine2233.github.io/astro-applications/en/link-clipper/help/",
+  "whatsNew": "مینٹیننس اپ ڈیٹ: بگز کی اصلاح اور کارکردگی میں بہتری۔"
+}

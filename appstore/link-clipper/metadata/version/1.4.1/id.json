@@ -1,0 +1,8 @@
+{
+  "description": "Salin tautan setiap halaman di Safari — bersih atau siap untuk Markdown.\n\nLink Clipper adalah ekstensi Safari untuk Mac yang menyalin halaman saat ini sebagai tautan. Aplikasi ini menghapus parameter pelacakan, mengambil judul halaman, dan dapat menempelkan hasilnya sebagai [Judul halaman](https://example.com).\n\n• Satu klik menyalin URL yang sudah dibersihkan\n• Tahan Option (atau gunakan pintasan) untuk menyalin sebagai [judul](url)\n• Parameter pelacakan seperti utm_*, fbclid, dan gclid dihapus otomatis\n• Tombol di bilah alat Safari dan item di menu klik kanan\n• Beli sekali: tanpa langganan, tanpa akun\n• Semua terjadi di Mac Anda; tanpa pengumpulan data\n\nUntuk pengembang, penulis, mahasiswa, dan siapa pun yang menempel tautan di Notion, Obsidian, email, atau file Markdown.\n\nmacOS 15 atau lebih baru.\n\nKetentuan Penggunaan (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nKebijakan Privasi: https://amine2233.github.io/astro-applications/en/link-clipper/privacy/",
+  "keywords": "pelacakan,hapus,papan klip,teks,peramban,markdown,catatan,ekstensi,safari,halaman",
+  "marketingUrl": "https://amine2233.github.io/astro-applications/en/link-clipper/",
+  "promotionalText": "Salin halaman apa pun sebagai tautan bersih atau Markdown [judul](url) dari bilah alat Safari. Parameter pelacakan dihapus otomatis.",
+  "supportUrl": "https://amine2233.github.io/astro-applications/en/link-clipper/help/",
+  "whatsNew": "Pembaruan pemeliharaan: perbaikan bug dan peningkatan kinerja."
+}

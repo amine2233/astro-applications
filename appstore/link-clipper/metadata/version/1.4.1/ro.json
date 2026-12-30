@@ -1,0 +1,8 @@
+{
+  "description": "Copiază linkul oricărei pagini din Safari — curat sau gata pentru Markdown.\n\nLink Clipper este o extensie Safari pentru Mac care copiază pagina curentă ca link. Elimină parametrii de urmărire, preia titlul paginii și poate lipi rezultatul ca [Titlul paginii](https://example.com).\n\n• Un clic copiază URL-ul curățat\n• Ține apăsat Option (sau folosește scurtătura) pentru copiere ca [titlu](url)\n• Parametrii de urmărire precum utm_*, fbclid și gclid sunt eliminați automat\n• Un buton în bara Safari și o opțiune în meniul de clic dreapta\n• Achiziție unică: fără abonament, fără cont\n• Totul se întâmplă pe Macul tău; fără colectare de date\n\nPentru dezvoltatori, autori, studenți și toți cei care lipesc linkuri în Notion, Obsidian, e-mailuri sau fișiere Markdown.\n\nmacOS 15 sau mai nou.\n\nTermeni de utilizare (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPolitica de confidențialitate: https://amine2233.github.io/astro-applications/en/link-clipper/privacy/",
+  "keywords": "urmărire,eliminare,clipboard,text,browser,markdown,note,extensie,safari,pagină",
+  "marketingUrl": "https://amine2233.github.io/astro-applications/en/link-clipper/",
+  "promotionalText": "Copiază orice pagină ca link curat sau ca Markdown [titlu](url) din bara Safari. Parametrii de urmărire sunt eliminați automat.",
+  "supportUrl": "https://amine2233.github.io/astro-applications/en/link-clipper/help/",
+  "whatsNew": "Actualizare de întreținere: remedieri și îmbunătățiri de performanță."
+}

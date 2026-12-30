@@ -1,0 +1,8 @@
+{
+  "description": "Safari의 모든 페이지 링크를 깔끔하게 또는 마크다운으로 복사하세요.\n\nLink Clipper는 현재 페이지를 링크로 복사하는 Mac용 Safari 확장 프로그램입니다. 추적 파라미터를 제거하고 페이지 제목을 가져와 [페이지 제목](https://example.com) 형식으로 붙여 넣을 수 있습니다.\n\n일반 링크 또는 마크다운\n• 클릭 한 번으로 정리된 URL 복사\n• Option 키를 누르거나 단축키를 사용해 [제목](url)으로 복사\n• 확장 팝오버에서 기본 형식을 URL 또는 마크다운으로 선택\n\n깔끔한 링크\n• utm_*, fbclid, gclid 같은 추적 파라미터를 자동으로 제거\n• 설정할 것이 없음\n\n방해하지 않음\n• Safari 도구 막대 버튼과 오른쪽 클릭 메뉴 항목\n• 가볍고 빠름\n• 일회 구매: 구독 없음, 계정 없음\n\n처음부터 개인정보 보호\n• 모든 처리는 Mac에서\n• 데이터 수집 없음\n\n개발자, 작가, 학생, 그리고 Notion, Obsidian, 이메일, 마크다운 파일에 링크를 붙여 넣는 모든 사람을 위해.\n\nmacOS 15 이상.\n\n이용 약관(EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\n개인정보 처리방침: https://amine2233.github.io/astro-applications/en/link-clipper/privacy/",
+  "keywords": "추적,제거,클립보드,텍스트,브라우저,마크다운,메모,확장,safari,페이지,url,저장,공유,notion,obsidian,이메일",
+  "marketingUrl": "https://amine2233.github.io/astro-applications/en/link-clipper/",
+  "promotionalText": "Safari 도구 막대에서 모든 페이지를 깔끔한 링크나 마크다운 [제목](url)으로 복사하세요. 추적 파라미터는 자동으로 제거됩니다.",
+  "supportUrl": "https://amine2233.github.io/astro-applications/en/link-clipper/help/",
+  "whatsNew": "유지 관리 업데이트: 버그 수정 및 성능 개선."
+}

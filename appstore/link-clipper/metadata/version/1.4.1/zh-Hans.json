@@ -1,0 +1,8 @@
+{
+  "description": "复制 Safari 中任意页面的链接——干净版或可直接用于 Markdown。\n\nLink Clipper 是 Mac 上的 Safari 扩展，把当前页面复制为链接。它会去除跟踪参数、获取页面标题，并能把结果粘贴为 [页面标题](https://example.com)。\n\n纯链接或 Markdown\n• 点击一次即复制清理后的网址\n• 按住 Option（或使用快捷键）复制为 [标题](url)\n• 在扩展弹窗中选择网址或 Markdown 作为默认格式\n\n干净的链接\n• 自动移除 utm_*、fbclid 和 gclid 等跟踪参数\n• 无需任何设置\n\n不碍事\n• Safari 工具栏按钮和右键菜单项\n• 轻巧快速\n• 一次购买：无订阅、无账户\n\n设计即私密\n• 一切都在你的 Mac 上完成\n• 不收集数据\n\n适合开发者、写作者、学生，以及把链接粘贴到 Notion、Obsidian、邮件或 Markdown 文件的每个人。\n\nmacOS 15 或更高版本。\n\n使用条款 (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\n隐私政策: https://amine2233.github.io/astro-applications/en/link-clipper/privacy/",
+  "keywords": "跟踪,去除,剪贴板,文本,浏览器,笔记,扩展,safari,网页,清理,网址,保存,分享,notion,obsidian,邮件",
+  "marketingUrl": "https://amine2233.github.io/astro-applications/en/link-clipper/",
+  "promotionalText": "在 Safari 工具栏把任意页面复制为干净的链接或 Markdown [标题](url)。跟踪参数会自动移除。",
+  "supportUrl": "https://amine2233.github.io/astro-applications/en/link-clipper/help/",
+  "whatsNew": "维护更新：修复问题并提升性能。"
+}

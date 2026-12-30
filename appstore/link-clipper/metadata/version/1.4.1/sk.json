@@ -1,0 +1,8 @@
+{
+  "description": "Kopírujte odkaz ľubovoľnej stránky v Safari — čistý alebo pripravený na Markdown.\n\nLink Clipper je rozšírenie Safari pre Mac, ktoré kopíruje aktuálnu stránku ako odkaz. Odstraňuje parametre sledovania, prevezme názov stránky a výsledok vie vložiť ako [Názov stránky](https://example.com).\n\n• Jedno kliknutie skopíruje očistenú URL\n• Podržte Option (alebo použite skratku) a skopíruje sa ako [názov](url)\n• Parametre sledovania ako utm_*, fbclid a gclid sa odstránia automaticky\n• Tlačidlo na paneli Safari a položka v kontextovej ponuke\n• Jednorazový nákup: bez predplatného, bez účtu\n• Všetko sa deje na vašom Macu; žiadne zhromažďovanie údajov\n\nPre vývojárov, autorov, študentov a každého, kto vkladá odkazy do Notionu, Obsidianu, e-mailov alebo súborov Markdown.\n\nmacOS 15 alebo novší.\n\nPodmienky používania (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nZásady ochrany osobných údajov: https://amine2233.github.io/astro-applications/en/link-clipper/privacy/",
+  "keywords": "sledovanie,odstrániť,schránka,text,prehliadač,markdown,poznámky,rozšírenie,safari,stránka",
+  "marketingUrl": "https://amine2233.github.io/astro-applications/en/link-clipper/",
+  "promotionalText": "Kopírujte ľubovoľnú stránku ako čistý odkaz alebo ako Markdown [názov](url) z panela Safari. Parametre sledovania sa odstránia automaticky.",
+  "supportUrl": "https://amine2233.github.io/astro-applications/en/link-clipper/help/",
+  "whatsNew": "Údržbová aktualizácia: opravy chýb a zlepšenie výkonu."
+}

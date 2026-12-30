@@ -1,0 +1,8 @@
+{
+  "description": "Копіюйте посилання будь-якої сторінки в Safari — чисте або готове для Markdown.\n\nLink Clipper — це розширення Safari для Mac, яке копіює поточну сторінку як посилання. Воно прибирає параметри відстеження, бере назву сторінки й може вставити результат як [Назва сторінки](https://example.com).\n\n• Один клік копіює очищений URL\n• Утримуйте Option (або скористайтеся сполученням) для копіювання як [назва](url)\n• Параметри відстеження, як-от utm_*, fbclid і gclid, видаляються автоматично\n• Кнопка на панелі Safari та пункт у контекстному меню\n• Одноразова покупка: без підписки й акаунта\n• Усе відбувається на вашому Mac; жодного збору даних\n\nДля розробників, авторів, студентів і всіх, хто вставляє посилання в Notion, Obsidian, листи чи файли Markdown.\n\nmacOS 15 або новіше.\n\nУмови використання (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nПолітика конфіденційності: https://amine2233.github.io/astro-applications/en/link-clipper/privacy/",
+  "keywords": "відстеження,видалити,буфер,текст,браузер,markdown,нотатки,розширення,safari,сторінка",
+  "marketingUrl": "https://amine2233.github.io/astro-applications/en/link-clipper/",
+  "promotionalText": "Копіюйте будь-яку сторінку як чисте посилання або як Markdown [назва](url) з панелі Safari. Параметри відстеження видаляються автоматично.",
+  "supportUrl": "https://amine2233.github.io/astro-applications/en/link-clipper/help/",
+  "whatsNew": "Технічне оновлення: виправлення та покращення швидкодії."
+}

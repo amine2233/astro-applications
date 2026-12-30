@@ -1,0 +1,8 @@
+{
+  "description": "Kopier lenken til hvilken som helst side i Safari — ren eller klar for Markdown.\n\nLink Clipper er en Safari-utvidelse for Mac som kopierer siden du er på som en lenke. Den fjerner sporingsparametere, henter sidetittelen og kan lime inn resultatet som [Sidetittel](https://example.com).\n\nENKEL ELLER MARKDOWN\n• Ett klikk kopierer den rensede URL-en\n• Hold nede Option (eller bruk snarveien din) for å kopiere som [tittel](url)\n• Velg URL eller Markdown som standardformat i utvidelsens popover\n\nRENE LENKER\n• Sporingsparametere som utm_*, fbclid og gclid fjernes automatisk\n• Ingenting å konfigurere\n\nHOLDER SEG I BAKGRUNNEN\n• En knapp i Safaris verktøylinje og et punkt i høyreklikkmenyen\n• Lett og rask\n• Engangskjøp: ingen abonnement, ingen konto\n\nPERSONVERN SOM STANDARD\n• Alt skjer på Mac-en din\n• Ingen datainnsamling\n\nFor utviklere, skribenter, studenter og alle som limer inn lenker i Notion, Obsidian, e-poster eller Markdown-filer.\n\nmacOS 15 eller nyere.\n\nBruksvilkår (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPersonvernerklæring: https://amine2233.github.io/astro-applications/en/link-clipper/privacy/",
+  "keywords": "sporing,fjerne,utklipp,tekst,markdown,notater,utvidelse,safari,side,rense",
+  "marketingUrl": "https://amine2233.github.io/astro-applications/en/link-clipper/",
+  "promotionalText": "Kopier hvilken som helst side som en ren lenke eller som Markdown [tittel](url) fra Safaris verktøylinje. Sporingsparametere fjernes for deg.",
+  "supportUrl": "https://amine2233.github.io/astro-applications/en/link-clipper/help/",
+  "whatsNew": "Vedlikeholdsoppdatering: feilrettinger og ytelsesforbedringer."
+}

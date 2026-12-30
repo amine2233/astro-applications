@@ -1,0 +1,8 @@
+{
+  "description": "Safariમાં કોઈપણ પૃષ્ઠની લિંક કૉપિ કરો — સાફ કે Markdown માટે તૈયાર.\n\nLink Clipper Mac માટેનું Safari એક્સટેન્શન છે જે ચાલુ પૃષ્ઠને લિંક તરીકે કૉપિ કરે છે. તે ટ્રેકિંગ પેરામીટર દૂર કરે છે, પૃષ્ઠનું શીર્ષક લે છે અને પરિણામને [પૃષ્ઠનું શીર્ષક](https://example.com) તરીકે પેસ્ટ કરી શકે છે.\n\n• એક ક્લિક સાફ URL કૉપિ કરે છે\n• Option દબાવી રાખો (અથવા શૉર્ટકટ વાપરો) [શીર્ષક](url) તરીકે કૉપિ કરવા\n• utm_*, fbclid અને gclid જેવા ટ્રેકિંગ પેરામીટર આપોઆપ દૂર થાય છે\n• Safari ટૂલબારમાં બટન અને રાઇટ-ક્લિક મેનૂમાં વિકલ્પ\n• એક વખતની ખરીદી: સબ્સ્ક્રિપ્શન નહીં, ખાતું નહીં\n• બધું તમારા Mac પર; કોઈ ડેટા સંગ્રહ નહીં\n\nડેવલપર્સ, લેખકો, વિદ્યાર્થીઓ અને જે Notion, Obsidian, ઇમેઇલ કે Markdown ફાઇલોમાં લિંક પેસ્ટ કરે છે તેમના માટે.\n\nmacOS 15 કે પછીનું.\n\nઉપયોગની શરતો (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nગોપનીયતા નીતિ: https://amine2233.github.io/astro-applications/en/link-clipper/privacy/",
+  "keywords": "ટ્રેકિંગ,દૂર કરો,ક્લિપબોર્ડ,ટેક્સ્ટ,બ્રાઉઝર,markdown,નોંધ,એક્સટેન્શન,safari,પૃષ્ઠ",
+  "marketingUrl": "https://amine2233.github.io/astro-applications/en/link-clipper/",
+  "promotionalText": "Safari ટૂલબારમાંથી કોઈપણ પૃષ્ઠને સાફ લિંક અથવા Markdown [શીર્ષક](url) તરીકે કૉપિ કરો. ટ્રેકિંગ પેરામીટર આપોઆપ દૂર થાય છે.",
+  "supportUrl": "https://amine2233.github.io/astro-applications/en/link-clipper/help/",
+  "whatsNew": "જાળવણી અપડેટ: બગ ફિક્સ અને પ્રદર્શન સુધારો."
+}

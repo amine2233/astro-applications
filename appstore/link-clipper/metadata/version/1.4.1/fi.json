@@ -1,0 +1,8 @@
+{
+  "description": "Kopioi minkä tahansa Safarin sivun linkki — siistinä tai valmiina Markdowniin.\n\nLink Clipper on Macin Safari-laajennus, joka kopioi nykyisen sivun linkkinä. Se poistaa seurantaparametrit, hakee sivun otsikon ja voi liittää tuloksen muodossa [Sivun otsikko](https://example.com).\n\nPLAIN TAI MARKDOWN\n• Yksi napsautus kopioi siivotun URL:n\n• Pidä Option-painettuna (tai käytä pikakuvaketta) kopioidaksesi muodossa [otsikko](url)\n• Valitse URL tai Markdown oletusformaatiksi laajennuksen ponnahdusikkunasta\n\nSIISTIT LINKIT\n• Seurantaparametrit kuten utm_*, fbclid ja gclid poistetaan automaattisesti\n• Ei mitään asetettavaa\n\nEI HÄIRITSE\n• Painike Safarin työkalupalkissa ja valinta oikean painikkeen valikossa\n• Kevyt ja nopea\n• Kertamaksu: ei tilausta, ei tiliä\n\nYKSITYISYYTTÄ ENSISIJAISESTI\n• Kaikki tapahtuu Macillasi\n• Ei tiedonkeruuta\n\nKehittäjille, kirjoittajille, opiskelijoille ja kaikille, jotka liittävät linkkejä Notioniin, Obsidianiin, sähköposteihin tai Markdown-tiedostoihin.\n\nmacOS 15 tai uudempi.\n\nKäyttöehdot (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nTietosuojakäytäntö: https://amine2233.github.io/astro-applications/en/link-clipper/privacy/",
+  "keywords": "seuranta,poista,leikepöytä,teksti,selain,markdown,muistiinpanot,laajennus,sivu,siistiä",
+  "marketingUrl": "https://amine2233.github.io/astro-applications/en/link-clipper/",
+  "promotionalText": "Kopioi mikä tahansa sivu siistinä linkkinä tai Markdown-muodossa [otsikko](url) Safarin työkalupalkista. Seurantaparametrit poistetaan puolestasi.",
+  "supportUrl": "https://amine2233.github.io/astro-applications/en/link-clipper/help/",
+  "whatsNew": "Huoltopäivitys: virhekorjauksia ja suorituskykyparannuksia."
+}

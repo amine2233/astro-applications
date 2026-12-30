@@ -1,0 +1,8 @@
+{
+  "description": "Safariలో ఏ పేజీ లింక్‌నైనా కాపీ చేయండి — శుభ్రంగా లేదా Markdown కోసం సిద్ధంగా.\n\nLink Clipper అనేది Mac కోసం Safari పొడిగింపు, ఇది ప్రస్తుత పేజీని లింక్‌గా కాపీ చేస్తుంది. ఇది ట్రాకింగ్ పారామితులను తొలగిస్తుంది, పేజీ శీర్షికను తీసుకుంటుంది మరియు ఫలితాన్ని [పేజీ శీర్షిక](https://example.com) గా అతికించగలదు.\n\n• ఒకే క్లిక్‌తో శుభ్రమైన URL కాపీ అవుతుంది\n• [శీర్షిక](url) గా కాపీ చేయడానికి Option నొక్కి ఉంచండి (లేదా షార్ట్‌కట్ వాడండి)\n• utm_*, fbclid, gclid వంటి ట్రాకింగ్ పారామితులు స్వయంచాలకంగా తొలగించబడతాయి\n• Safari సాధన పట్టీలో బటన్ మరియు కుడి-క్లిక్ మెనూలో ఒక అంశం\n• ఒకసారి కొనుగోలు: సబ్‌స్క్రిప్షన్ లేదు, ఖాతా లేదు\n• అంతా మీ Macలో; డేటా సేకరణ లేదు\n\nడెవలపర్‌లు, రచయితలు, విద్యార్థులు మరియు Notion, Obsidian, ఇమెయిల్ లేదా Markdown ఫైల్‌లలో లింక్‌లు అతికించే వారందరికీ.\n\nmacOS 15 లేదా తర్వాత.\n\nఉపయోగ నిబంధనలు (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nగోప్యతా విధానం: https://amine2233.github.io/astro-applications/en/link-clipper/privacy/",
+  "keywords": "ట్రాకింగ్,తొలగించు,క్లిప్‌బోర్డ్,టెక్స్ట్,బ్రౌజర్,markdown,గమనికలు,పొడిగింపు,safari,పేజీ",
+  "marketingUrl": "https://amine2233.github.io/astro-applications/en/link-clipper/",
+  "promotionalText": "Safari సాధన పట్టీ నుండి ఏ పేజీనైనా శుభ్రమైన లింక్‌గా లేదా Markdown [శీర్షిక](url) గా కాపీ చేయండి. ట్రాకింగ్ పారామితులు స్వయంచాలకంగా తొలగించబడతాయి.",
+  "supportUrl": "https://amine2233.github.io/astro-applications/en/link-clipper/help/",
+  "whatsNew": "నిర్వహణ నవీకరణ: బగ్ పరిష్కారాలు మరియు పనితీరు మెరుగుదలలు."
+}

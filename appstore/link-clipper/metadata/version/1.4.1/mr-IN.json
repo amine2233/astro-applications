@@ -1,0 +1,8 @@
+{
+  "description": "Safari मधील कोणत्याही पानाची लिंक कॉपी करा — स्वच्छ किंवा Markdown साठी तयार.\n\nLink Clipper हे Mac साठीचे Safari एक्स्टेंशन आहे जे सध्याचे पान लिंक म्हणून कॉपी करते. ते ट्रॅकिंग पॅरामीटर्स काढते, पानाचे शीर्षक घेते आणि निकाल [पानाचे शीर्षक](https://example.com) म्हणून पेस्ट करू शकते.\n\n• एका क्लिकने स्वच्छ URL कॉपी होते\n• [शीर्षक](url) म्हणून कॉपी करण्यासाठी Option दाबून ठेवा (किंवा शॉर्टकट वापरा)\n• utm_*, fbclid आणि gclid सारखे ट्रॅकिंग पॅरामीटर्स आपोआप काढले जातात\n• Safari टूलबारमध्ये बटण आणि राईट-क्लिक मेनूमध्ये पर्याय\n• एकदाच खरेदी: सदस्यता नाही, खाते नाही\n• सर्व काही तुमच्या Mac वर; डेटा संकलन नाही\n\nडेव्हलपर्स, लेखक, विद्यार्थी आणि Notion, Obsidian, ईमेल किंवा Markdown फाइल्समध्ये लिंक पेस्ट करणाऱ्या सर्वांसाठी.\n\nmacOS 15 किंवा नंतरचे.\n\nवापराच्या अटी (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nगोपनीयता धोरण: https://amine2233.github.io/astro-applications/en/link-clipper/privacy/",
+  "keywords": "ट्रॅकिंग,काढा,क्लिपबोर्ड,मजकूर,ब्राउझर,markdown,नोंदी,एक्स्टेंशन,safari,पान",
+  "marketingUrl": "https://amine2233.github.io/astro-applications/en/link-clipper/",
+  "promotionalText": "Safari टूलबारमधून कोणतेही पान स्वच्छ लिंक किंवा Markdown [शीर्षक](url) म्हणून कॉपी करा. ट्रॅकिंग पॅरामीटर्स आपोआप काढले जातात.",
+  "supportUrl": "https://amine2233.github.io/astro-applications/en/link-clipper/help/",
+  "whatsNew": "देखभाल अपडेट: बग निराकरण आणि कार्यक्षमता सुधारणा."
+}

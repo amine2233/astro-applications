@@ -1,0 +1,8 @@
+{
+  "description": "Kopirajte poveznicu bilo koje stranice u Safariju — čistu ili spremnu za Markdown.\n\nLink Clipper je Safari proširenje za Mac koje kopira trenutnu stranicu kao poveznicu. Uklanja parametre praćenja, uzima naslov stranice i može zalijepiti rezultat kao [Naslov stranice](https://example.com).\n\n• Jedan klik kopira očišćeni URL\n• Držite Option (ili upotrijebite prečac) za kopiranje kao [naslov](url)\n• Parametri praćenja kao utm_*, fbclid i gclid uklanjaju se automatski\n• Gumb u alatnoj traci Safarija i stavka u izborniku desnog klika\n• Jednokratna kupnja: bez pretplate, bez računa\n• Sve se odvija na vašem Macu; bez prikupljanja podataka\n\nZa programere, pisce, studente i sve koji lijepe poveznice u Notion, Obsidian, e-poštu ili Markdown datoteke.\n\nmacOS 15 ili noviji.\n\nUvjeti korištenja (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPolitika privatnosti: https://amine2233.github.io/astro-applications/en/link-clipper/privacy/",
+  "keywords": "praćenje,ukloniti,međuspremnik,tekst,preglednik,markdown,bilješke,proširenje,safari,stranica",
+  "marketingUrl": "https://amine2233.github.io/astro-applications/en/link-clipper/",
+  "promotionalText": "Kopirajte bilo koju stranicu kao čistu poveznicu ili kao Markdown [naslov](url) iz alatne trake Safarija. Parametri praćenja uklanjaju se automatski.",
+  "supportUrl": "https://amine2233.github.io/astro-applications/en/link-clipper/help/",
+  "whatsNew": "Ažuriranje održavanja: ispravci grešaka i bolje performanse."
+}

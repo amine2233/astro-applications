@@ -1,0 +1,8 @@
+{
+  "description": "Sao chép liên kết của mọi trang trong Safari — sạch sẽ hoặc sẵn sàng cho Markdown.\n\nLink Clipper là tiện ích Safari cho Mac, sao chép trang đang mở thành liên kết. Ứng dụng loại bỏ tham số theo dõi, lấy tiêu đề trang và có thể dán kết quả dưới dạng [Tiêu đề trang](https://example.com).\n\n• Một cú nhấp sao chép URL đã làm sạch\n• Giữ Option (hoặc dùng phím tắt) để sao chép thành [tiêu đề](url)\n• Tham số theo dõi như utm_*, fbclid và gclid được tự động loại bỏ\n• Nút trên thanh công cụ Safari và mục trong menu chuột phải\n• Mua một lần: không đăng ký, không tài khoản\n• Mọi thứ xử lý trên Mac của bạn; không thu thập dữ liệu\n\nDành cho lập trình viên, người viết, sinh viên và bất kỳ ai dán liên kết vào Notion, Obsidian, email hoặc tệp Markdown.\n\nmacOS 15 trở lên.\n\nĐiều khoản sử dụng (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nChính sách quyền riêng tư: https://amine2233.github.io/astro-applications/en/link-clipper/privacy/",
+  "keywords": "theo dõi,xóa,bộ nhớ tạm,văn bản,trình duyệt,markdown,ghi chú,tiện ích,safari,trang",
+  "marketingUrl": "https://amine2233.github.io/astro-applications/en/link-clipper/",
+  "promotionalText": "Sao chép mọi trang thành liên kết sạch hoặc Markdown [tiêu đề](url) từ thanh công cụ Safari. Tham số theo dõi được tự động loại bỏ.",
+  "supportUrl": "https://amine2233.github.io/astro-applications/en/link-clipper/help/",
+  "whatsNew": "Cập nhật bảo trì: sửa lỗi và cải thiện hiệu năng."
+}

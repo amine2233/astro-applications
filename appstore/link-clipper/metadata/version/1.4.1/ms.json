@@ -1,0 +1,8 @@
+{
+  "description": "Salin pautan mana-mana halaman dalam Safari — bersih atau sedia untuk Markdown.\n\nLink Clipper ialah sambungan Safari untuk Mac yang menyalin halaman semasa sebagai pautan. Ia membuang parameter penjejakan, mengambil tajuk halaman, dan boleh menampal hasilnya sebagai [Tajuk halaman](https://example.com).\n\n• Satu klik menyalin URL yang telah dibersihkan\n• Tahan Option (atau guna pintasan) untuk menyalin sebagai [tajuk](url)\n• Parameter penjejakan seperti utm_*, fbclid dan gclid dibuang automatik\n• Butang di bar alat Safari dan item dalam menu klik kanan\n• Beli sekali: tanpa langganan, tanpa akaun\n• Semua berlaku pada Mac anda; tiada pengumpulan data\n\nUntuk pembangun, penulis, pelajar dan sesiapa yang menampal pautan dalam Notion, Obsidian, e-mel atau fail Markdown.\n\nmacOS 15 atau lebih baru.\n\nTerma Penggunaan (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nDasar Privasi: https://amine2233.github.io/astro-applications/en/link-clipper/privacy/",
+  "keywords": "penjejakan,buang,papan keratan,teks,pelayar,markdown,nota,sambungan,safari,halaman",
+  "marketingUrl": "https://amine2233.github.io/astro-applications/en/link-clipper/",
+  "promotionalText": "Salin mana-mana halaman sebagai pautan bersih atau Markdown [tajuk](url) daripada bar alat Safari. Parameter penjejakan dibuang secara automatik.",
+  "supportUrl": "https://amine2233.github.io/astro-applications/en/link-clipper/help/",
+  "whatsNew": "Kemas kini penyelenggaraan: pembaikan pepijat dan peningkatan prestasi."
+}
