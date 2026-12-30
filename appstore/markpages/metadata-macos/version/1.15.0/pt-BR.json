@@ -1,0 +1,8 @@
+{
+  "description": "Salve uma página com um toque e abra depois: Markpages é um gerenciador de favoritos e app de ler depois para iPhone, iPad e Mac.\n\nChega de links perdidos, abas abertas e prints de coisas que você queria ler.\n\n• Salve pelo Compartilhar no Safari e em outros apps, cole um link ou use a extensão do Safari no macOS\n• Pastas e subpastas com ícone e cor, ordenação por data ou título e ordem manual\n• Favoritos, marcar como lido, busca em toda a biblioteca, estatísticas\n• Abra páginas salvas em uma visualização do Safari em tela cheia\n• Sincronização iCloud entre iPhone, iPad e Mac ou armazenamento local\n• Resumos com o Apple Intelligence (iOS 26, iPadOS 26, macOS 26), gerados no dispositivo\n\nO Markpages é grátis.\n\nTermos de uso (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPolítica de privacidade: https://amine2233.github.io/astro-applications/en/markpages/privacy/",
+  "keywords": "salvar,paginas,artigo,link,favoritos,pastas,lista,leitura,safari,extensao,sincronizar,organizar",
+  "marketingUrl": "https://amine2233.github.io/astro-applications/en/markpages/",
+  "promotionalText": "Salve uma página com um toque e leia depois. Pastas, favoritos, busca e sincronização iCloud no iPhone, iPad e Mac.",
+  "supportUrl": "https://amine2233.github.io/astro-applications/en/markpages/help/",
+  "whatsNew": "1.15.0\n• Os favoritos abrem em uma visualização do Safari em tela cheia.\n• Resuma páginas salvas com o Apple Intelligence (iOS 26, iPadOS 26, macOS 26).\n• Busca, estatísticas e correções nas extensões."
+}

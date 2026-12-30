@@ -1,0 +1,8 @@
+{
+  "description": "Gem en side med ét tryk og åbn den senere – Markpages er en bogmærkehåndtering og read-later-app til iPhone, iPad og Mac.\n\nSlut med mistede links, åbne faner og skærmbilleder af ting, du ville læse.\n\n• Gem via Del i Safari og andre apps, indsæt et link eller brug Safari-udvidelsen på macOS\n• Mapper og undermapper med ikon og farve, sortering efter dato eller titel og manuel rækkefølge\n• Favoritter, læst/ulæst, søg i hele biblioteket, statistik\n• Åbn gemte sider i en Safari-visning på fuld skærm\n• iCloud-synkronisering mellem iPhone, iPad og Mac eller lokal lagring\n• Resuméer med Apple Intelligence (iOS 26, iPadOS 26, macOS 26), lavet på enheden\n\nMarkpages er gratis.\n\nVilkår for brug (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivatlivspolitik: https://amine2233.github.io/astro-applications/en/markpages/privacy/",
+  "keywords": "gemme,sider,artikel,link,favoritter,mapper,læseliste,safari,udvidelse,synkronisere,organisere",
+  "marketingUrl": "https://amine2233.github.io/astro-applications/en/markpages/",
+  "promotionalText": "Gem en side med ét tryk og læs den senere. Mapper, favoritter, søgning og iCloud-synk på iPhone, iPad og Mac.",
+  "supportUrl": "https://amine2233.github.io/astro-applications/en/markpages/help/",
+  "whatsNew": "1.15.0\n• Bogmærker åbner i en Safari-visning på fuld skærm.\n• Opsummer gemte sider med Apple Intelligence (iOS 26, iPadOS 26, macOS 26).\n• Søgning, statistik og rettelser i udvidelserne."
+}

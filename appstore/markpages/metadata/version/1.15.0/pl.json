@@ -1,0 +1,8 @@
+{
+  "description": "Zapisz stronę jednym dotknięciem i otwórz ją później – Markpages to menedżer zakładek i aplikacja do czytania na później na iPhone'a, iPada i Maca.\n\nKoniec z zgubionymi linkami, otwartymi kartami i zrzutami ekranu rzeczy, które miałeś przeczytać.\n\n• Zapisuj przez Udostępnij w Safari i innych aplikacjach, wklej link lub użyj rozszerzenia Safari na macOS\n• Foldery i podfoldery z ikoną i kolorem, sortowanie po dacie lub tytule i ręczna kolejność\n• Ulubione, oznaczenie jako przeczytane, wyszukiwanie w całej bibliotece, statystyki\n• Otwieraj zapisane strony w widoku Safari na pełnym ekranie\n• Synchronizacja iCloud między iPhonem, iPadem a Makiem lub pamięć lokalna\n• Streszczenia z Apple Intelligence (iOS 26, iPadOS 26, macOS 26), generowane na urządzeniu\n\nMarkpages jest darmowe.\n\nWarunki korzystania (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPolityka prywatności: https://amine2233.github.io/astro-applications/en/markpages/privacy/",
+  "keywords": "zapisz,strony,artykul,link,ulubione,foldery,lista,czytanie,safari,rozszerzenie,synchronizacja",
+  "marketingUrl": "https://amine2233.github.io/astro-applications/en/markpages/",
+  "promotionalText": "Zapisz stronę jednym dotknięciem i przeczytaj później. Foldery, ulubione, wyszukiwanie i synchronizacja iCloud na iPhonie, iPadzie i Macu.",
+  "supportUrl": "https://amine2233.github.io/astro-applications/en/markpages/help/",
+  "whatsNew": "1.15.0\n• Zakładki otwierają się w widoku Safari na pełnym ekranie.\n• Streszczaj zapisane strony z Apple Intelligence (iOS 26, iPadOS 26, macOS 26).\n• Wyszukiwanie, statystyki i poprawki w rozszerzeniach."
+}

@@ -1,0 +1,8 @@
+{
+  "description": "ページをワンタップで保存し、後から開く。MarkpagesはiPhone・iPad・Mac向けのブックマーク管理とあとで読むアプリです。\n\nリンクをなくしたり、タブを開きっぱなしにしたり、読みたかったもののスクリーンショットを残したりする必要はもうありません。\n\n• Safariや他のアプリの共有から保存、リンクを貼り付け、macOSではSafari拡張機能も利用可能\n• アイコンと色付きのフォルダとサブフォルダ、日付やタイトルでの並べ替え、手動の並び替え\n• お気に入り、既読管理、ライブラリ全体の検索、統計\n• 保存したページをフルスクリーンのSafari表示で開く\n• iPhone・iPad・Mac間のiCloud同期、またはローカル保存\n• Apple Intelligenceによる要約（iOS 26、iPadOS 26、macOS 26）は端末上で生成\n\nMarkpagesは無料です。\n\n利用規約（EULA）: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nプライバシーポリシー: https://amine2233.github.io/astro-applications/en/markpages/privacy/",
+  "keywords": "保存,ページ,記事,リンク,お気に入り,フォルダ,リスト,読書,safari,拡張機能,同期,整理,ウェブ,クリップ,オフライン,メモ,シェア,タグ",
+  "marketingUrl": "https://amine2233.github.io/astro-applications/en/markpages/",
+  "promotionalText": "ページをワンタップで保存して後で読む。フォルダ、お気に入り、検索、iCloud同期をiPhone・iPad・Macで。",
+  "supportUrl": "https://amine2233.github.io/astro-applications/en/markpages/help/",
+  "whatsNew": "1.15.0\n• ブックマークがフルスクリーンのSafari表示で開きます。\n• Apple Intelligenceで保存したページを要約（iOS 26、iPadOS 26、macOS 26）。\n• 検索、統計、拡張機能の修正。"
+}

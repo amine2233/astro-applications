@@ -1,0 +1,8 @@
+{
+  "description": "ఒక్క ట్యాప్‌లో పేజీని సేవ్ చేసి తర్వాత తెరవండి — Markpages అనేది iPhone, iPad, Mac కోసం బుక్‌మార్క్ మేనేజర్ మరియు తర్వాత చదివే యాప్.\n\nపోయిన లింక్‌లు, తెరిచి ఉన్న ట్యాబ్‌లు, చదవాలనుకున్న వాటి స్క్రీన్‌షాట్‌లు ఇక లేవు.\n\n• Safari మరియు ఇతర యాప్‌ల షేర్ నుండి సేవ్ చేయండి, లింక్ అతికించండి లేదా macOS లో Safari పొడిగింపు వాడండి\n• చిహ్నం మరియు రంగుతో ఫోల్డర్‌లు, ఉపఫోల్డర్‌లు, తేదీ లేదా శీర్షిక ప్రకారం క్రమం, చేతితో క్రమం\n• ఇష్టమైనవి, చదివినట్లు గుర్తించండి, మొత్తం లైబ్రరీలో శోధన, గణాంకాలు\n• సేవ్ చేసిన పేజీలను పూర్తి స్క్రీన్ Safari వీక్షణలో తెరవండి\n• iPhone, iPad, Mac మధ్య iCloud సింక్ లేదా స్థానిక నిల్వ\n• Apple Intelligence సారాంశాలు (iOS 26, iPadOS 26, macOS 26), పరికరంలోనే తయారవుతాయి\n\nMarkpages ఉచితం.\n\nఉపయోగ నిబంధనలు (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nగోప్యతా విధానం: https://amine2233.github.io/astro-applications/en/markpages/privacy/",
+  "keywords": "సేవ్,పేజీ,వ్యాసం,లింక్,ఇష్టమైనవి,ఫోల్డర్,జాబితా,చదవడం,safari,పొడిగింపు,సింక్",
+  "marketingUrl": "https://amine2233.github.io/astro-applications/en/markpages/",
+  "promotionalText": "ఒక్క ట్యాప్‌లో పేజీని సేవ్ చేసి తర్వాత చదవండి. iPhone, iPad, Mac లో ఫోల్డర్‌లు, ఇష్టమైనవి, శోధన మరియు iCloud సింక్.",
+  "supportUrl": "https://amine2233.github.io/astro-applications/en/markpages/help/",
+  "whatsNew": "1.15.0\n• బుక్‌మార్క్‌లు పూర్తి స్క్రీన్ Safari వీక్షణలో తెరుచుకుంటాయి.\n• Apple Intelligence తో సేవ్ చేసిన పేజీల సారాంశం (iOS 26, iPadOS 26, macOS 26).\n• శోధన, గణాంకాలు, పొడిగింపుల్లో మరమ్మతులు."
+}

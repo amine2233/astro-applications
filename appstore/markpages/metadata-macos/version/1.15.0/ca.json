@@ -1,0 +1,8 @@
+{
+  "description": "Desa una pàgina amb un toc i obre-la després: Markpages és un gestor de marcadors i una app de llegir després per a iPhone, iPad i Mac.\n\nS'han acabat els enllaços perduts, les pestanyes obertes i les captures del que volies llegir.\n\n• Desa des de Compartir al Safari i altres apps, enganxa un enllaç o fes servir l'extensió del Safari al macOS\n• Carpetes i subcarpetes amb icona i color, ordenació per data o títol i ordre manual\n• Favorits, marcar com a llegit, cerca a tota la biblioteca, estadístiques\n• Obre pàgines desades en una vista Safari a pantalla completa\n• Sincronització iCloud entre iPhone, iPad i Mac o emmagatzematge local\n• Resums amb Apple Intelligence (iOS 26, iPadOS 26, macOS 26), generats al dispositiu\n\nMarkpages és gratuïta.\n\nCondicions d'ús (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPolítica de privadesa: https://amine2233.github.io/astro-applications/en/markpages/privacy/",
+  "keywords": "desar,pagines,article,enllac,favorits,carpetes,llista,lectura,safari,extensio,sincronitzar",
+  "marketingUrl": "https://amine2233.github.io/astro-applications/en/markpages/",
+  "promotionalText": "Desa una pàgina amb un toc i llegeix-la després. Carpetes, favorits, cerca i sincronització iCloud a l'iPhone, l'iPad i el Mac.",
+  "supportUrl": "https://amine2233.github.io/astro-applications/en/markpages/help/",
+  "whatsNew": "1.15.0\n• Els marcadors s'obren en una vista Safari a pantalla completa.\n• Resumeix pàgines desades amb Apple Intelligence (iOS 26, iPadOS 26, macOS 26).\n• Cerca, estadístiques i correccions a les extensions."
+}

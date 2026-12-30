@@ -1,0 +1,8 @@
+{
+  "description": "احفظ صفحة بلمسة واحدة وافتحها لاحقًا — Markpages هو مدير إشارات مرجعية وتطبيق للقراءة لاحقًا على iPhone وiPad وMac.\n\nلا مزيد من الروابط المفقودة والتبويبات المفتوحة ولقطات الشاشة لأشياء نويت قراءتها.\n\n• احفظ من المشاركة في Safari والتطبيقات الأخرى، أو الصق رابطًا، أو استخدم إضافة Safari على macOS\n• مجلدات ومجلدات فرعية بأيقونة ولون، وفرز بالتاريخ أو العنوان، وترتيب يدوي\n• مفضلة، تعليم كمقروء، بحث في كامل المكتبة، إحصاءات\n• افتح الصفحات المحفوظة في عرض Safari بملء الشاشة\n• مزامنة iCloud بين iPhone وiPad وMac أو تخزين محلي\n• ملخصات مع Apple Intelligence (iOS 26 وiPadOS 26 وmacOS 26) تُنشأ على الجهاز\n\nMarkpages مجاني.\n\nشروط الاستخدام (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nسياسة الخصوصية: https://amine2233.github.io/astro-applications/en/markpages/privacy/",
+  "keywords": "حفظ,صفحات,مقال,رابط,مفضلة,مجلدات,قائمة,قراءة,safari,إضافة,مزامنة,تنظيم,ويب,دون اتصال,ملاحظات,مشاركة",
+  "marketingUrl": "https://amine2233.github.io/astro-applications/en/markpages/",
+  "promotionalText": "احفظ صفحة بلمسة واحدة واقرأها لاحقًا. مجلدات ومفضلة وبحث ومزامنة iCloud على iPhone وiPad وMac.",
+  "supportUrl": "https://amine2233.github.io/astro-applications/en/markpages/help/",
+  "whatsNew": "1.15.0\n• تُفتح الإشارات المرجعية في عرض Safari بملء الشاشة.\n• لخّص الصفحات المحفوظة مع Apple Intelligence (iOS 26 وiPadOS 26 وmacOS 26).\n• بحث وإحصاءات وإصلاحات في الإضافات."
+}

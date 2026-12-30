@@ -1,0 +1,8 @@
+{
+  "description": "Tallenna sivu yhdellä napautuksella ja avaa se myöhemmin – Markpages on kirjanmerkkien hallinta- ja lukulistasovellus iPhonelle, iPadille ja Macille.\n\nEi enää kadonneita linkkejä, avoimia välilehtiä ja kuvakaappauksia asioista, jotka aioit lukea.\n\n• Tallenna Jakamisesta Safarissa ja muissa sovelluksissa, liitä linkki tai käytä Safari-laajennusta macOS:llä\n• Kansiot ja alikansiot kuvakkeella ja värillä, lajittelu päivämäärän tai otsikon mukaan ja manuaalinen järjestys\n• Suosikit, luettu/lukematon, haku koko kirjastosta, tilastot\n• Avaa tallennetut sivut Safarin koko näytön näkymässä\n• iCloud-synkronointi iPhonen, iPadin ja Macin välillä tai paikallinen tallennus\n• Tiivistelmät Apple Intelligencellä (iOS 26, iPadOS 26, macOS 26), luotu laitteessa\n\nMarkpages on ilmainen.\n\nKäyttöehdot (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nTietosuojakäytäntö: https://amine2233.github.io/astro-applications/en/markpages/privacy/",
+  "keywords": "tallenna,sivut,artikkeli,linkki,suosikit,kansiot,lukulista,safari,laajennus,synkronoida,järjestää",
+  "marketingUrl": "https://amine2233.github.io/astro-applications/en/markpages/",
+  "promotionalText": "Tallenna sivu yhdellä napautuksella ja lue myöhemmin. Kansiot, suosikit, haku ja iCloud-synkronointi iPhonella, iPadilla ja Macilla.",
+  "supportUrl": "https://amine2233.github.io/astro-applications/en/markpages/help/",
+  "whatsNew": "1.15.0\n• Kirjanmerkit avautuvat Safarin koko näytön näkymässä.\n• Tiivistä tallennetut sivut Apple Intelligencellä (iOS 26, iPadOS 26, macOS 26).\n• Haku, tilastot ja korjaukset laajennuksiin."
+}

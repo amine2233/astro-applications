@@ -1,0 +1,8 @@
+{
+  "description": "এক ট্যাপে পৃষ্ঠা সংরক্ষণ করুন এবং পরে খুলুন — Markpages হলো iPhone, iPad ও Mac-এর জন্য বুকমার্ক ম্যানেজার ও পরে পড়ার অ্যাপ।\n\nহারানো লিংক, খোলা ট্যাব আর পড়তে চাওয়া জিনিসের স্ক্রিনশটের দিন শেষ।\n\n• Safari ও অন্য অ্যাপে শেয়ার থেকে সংরক্ষণ করুন, লিংক পেস্ট করুন বা macOS-এ Safari এক্সটেনশন ব্যবহার করুন\n• আইকন ও রংসহ ফোল্ডার ও সাবফোল্ডার, তারিখ বা শিরোনাম দিয়ে সাজানো এবং হাতে সাজানো\n• প্রিয়, পড়া হিসেবে চিহ্নিত, পুরো লাইব্রেরিতে অনুসন্ধান, পরিসংখ্যান\n• সংরক্ষিত পৃষ্ঠা পূর্ণপর্দার Safari দৃশ্যে খুলুন\n• iPhone, iPad ও Mac-এর মধ্যে iCloud সিঙ্ক বা লোকাল স্টোরেজ\n• Apple Intelligence দিয়ে সারাংশ (iOS 26, iPadOS 26, macOS 26), ডিভাইসেই তৈরি\n\nMarkpages বিনামূল্যে।\n\nব্যবহারের শর্তাবলি (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nগোপনীয়তা নীতি: https://amine2233.github.io/astro-applications/en/markpages/privacy/",
+  "keywords": "সংরক্ষণ,পৃষ্ঠা,নিবন্ধ,লিংক,প্রিয়,ফোল্ডার,তালিকা,পড়া,safari,এক্সটেনশন,সিঙ্ক",
+  "marketingUrl": "https://amine2233.github.io/astro-applications/en/markpages/",
+  "promotionalText": "এক ট্যাপে পৃষ্ঠা সংরক্ষণ করুন ও পরে পড়ুন। iPhone, iPad ও Mac-এ ফোল্ডার, প্রিয়, অনুসন্ধান ও iCloud সিঙ্ক।",
+  "supportUrl": "https://amine2233.github.io/astro-applications/en/markpages/help/",
+  "whatsNew": "1.15.0\n• বুকমার্ক পূর্ণপর্দার Safari দৃশ্যে খোলে।\n• Apple Intelligence দিয়ে সংরক্ষিত পৃষ্ঠার সারাংশ (iOS 26, iPadOS 26, macOS 26)।\n• অনুসন্ধান, পরিসংখ্যান ও এক্সটেনশনে সংশোধন।"
+}

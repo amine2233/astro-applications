@@ -1,0 +1,8 @@
+{
+  "description": "Bir sayfayı tek dokunuşla kaydedin, sonra açın – Markpages iPhone, iPad ve Mac için bir yer imi yöneticisi ve sonra okuma uygulamasıdır.\n\nKaybolan bağlantılar, açık sekmeler ve okumak istediğiniz şeylerin ekran görüntüleri artık yok.\n\n• Safari ve diğer uygulamalardan Paylaş ile kaydedin, bağlantı yapıştırın veya macOS'ta Safari uzantısını kullanın\n• Simge ve renkli klasörler ve alt klasörler, tarih veya başlığa göre sıralama ve elle sıralama\n• Sık kullanılanlar, okundu olarak işaretleme, tüm kitaplıkta arama, istatistikler\n• Kaydedilen sayfaları tam ekran Safari görünümünde açın\n• iPhone, iPad ve Mac arasında iCloud senkronizasyonu veya yerel depolama\n• Apple Intelligence ile özetler (iOS 26, iPadOS 26, macOS 26), cihazda oluşturulur\n\nMarkpages ücretsizdir.\n\nKullanım Koşulları (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nGizlilik Politikası: https://amine2233.github.io/astro-applications/en/markpages/privacy/",
+  "keywords": "kaydet,sayfalar,makale,baglanti,sik kullanilan,klasorler,liste,okuma,safari,uzanti,senkronize",
+  "marketingUrl": "https://amine2233.github.io/astro-applications/en/markpages/",
+  "promotionalText": "Bir sayfayı tek dokunuşla kaydedin, sonra okuyun. Klasörler, sık kullanılanlar, arama ve iCloud senkronizasyonu iPhone, iPad ve Mac'te.",
+  "supportUrl": "https://amine2233.github.io/astro-applications/en/markpages/help/",
+  "whatsNew": "1.15.0\n• Yer imleri tam ekran Safari görünümünde açılır.\n• Kaydedilen sayfaları Apple Intelligence ile özetleyin (iOS 26, iPadOS 26, macOS 26).\n• Arama, istatistikler ve uzantılarda düzeltmeler."
+}

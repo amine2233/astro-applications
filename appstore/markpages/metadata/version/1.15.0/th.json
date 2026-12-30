@@ -1,0 +1,8 @@
+{
+  "description": "บันทึกหน้าด้วยการแตะครั้งเดียวแล้วเปิดภายหลัง — Markpages คือแอปจัดการบุ๊กมาร์กและอ่านทีหลังจากนี้สำหรับ iPhone, iPad และ Mac\n\nไม่ต้องมีลิงก์ที่หลงหาย แท็บที่เปิดค้าง หรือภาพหน้าจอของสิ่งที่ตั้งใจจะอ่านอีกต่อไป\n\n• บันทึกจากแชร์ใน Safari และแอปอื่น วางลิงก์ หรือใช้ส่วนขยาย Safari บน macOS\n• โฟลเดอร์และโฟลเดอร์ย่อยพร้อมไอคอนและสี เรียงตามวันที่หรือชื่อเรื่อง และจัดเรียงเอง\n• รายการโปรด ทำเครื่องหมายว่าอ่านแล้ว ค้นหาทั้งคลัง สถิติ\n• เปิดหน้าที่บันทึกในมุมมอง Safari แบบเต็มหน้าจอ\n• ซิงก์ iCloud ระหว่าง iPhone, iPad และ Mac หรือเก็บไว้ในอุปกรณ์\n• สรุปด้วย Apple Intelligence (iOS 26, iPadOS 26, macOS 26) ที่สร้างบนอุปกรณ์\n\nMarkpages ฟรี\n\nข้อกำหนดการใช้งาน (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nนโยบายความเป็นส่วนตัว: https://amine2233.github.io/astro-applications/en/markpages/privacy/",
+  "keywords": "บันทึก,หน้า,บทความ,ลิงก์,รายการโปรด,โฟลเดอร์,รายการ,อ่าน,safari,ส่วนขยาย,ซิงก์,จัดระเบียบ",
+  "marketingUrl": "https://amine2233.github.io/astro-applications/en/markpages/",
+  "promotionalText": "บันทึกหน้าด้วยการแตะครั้งเดียวแล้วอ่านภายหลัง โฟลเดอร์ รายการโปรด การค้นหา และซิงก์ iCloud บน iPhone, iPad และ Mac",
+  "supportUrl": "https://amine2233.github.io/astro-applications/en/markpages/help/",
+  "whatsNew": "1.15.0\n• บุ๊กมาร์กเปิดในมุมมอง Safari แบบเต็มหน้าจอ\n• สรุปหน้าที่บันทึกด้วย Apple Intelligence (iOS 26, iPadOS 26, macOS 26)\n• การค้นหา สถิติ และการแก้ไขในส่วนขยาย"
+}

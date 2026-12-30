@@ -1,0 +1,8 @@
+{
+  "description": "एक टैप में पेज सहेजें और बाद में खोलें — Markpages iPhone, iPad और Mac के लिए बुकमार्क प्रबंधक और बाद में पढ़ने वाला ऐप है।\n\nखोए लिंक, खुले टैब और पढ़ने की चीज़ों के स्क्रीनशॉट अब नहीं।\n\n• Safari और अन्य ऐप में शेयर से सहेजें, लिंक पेस्ट करें या macOS पर Safari एक्सटेंशन इस्तेमाल करें\n• आइकन और रंग वाले फ़ोल्डर और सबफ़ोल्डर, तारीख या शीर्षक से क्रम, और हाथ से क्रम\n• पसंदीदा, पढ़ा हुआ चिह्नित करें, पूरी लाइब्रेरी में खोज, आँकड़े\n• सहेजे गए पेज फ़ुल-स्क्रीन Safari दृश्य में खोलें\n• iPhone, iPad और Mac के बीच iCloud सिंक या लोकल स्टोरेज\n• Apple Intelligence से सारांश (iOS 26, iPadOS 26, macOS 26), डिवाइस पर बनें\n\nMarkpages मुफ़्त है।\n\nउपयोग की शर्तें (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nगोपनीयता नीति: https://amine2233.github.io/astro-applications/en/markpages/privacy/",
+  "keywords": "सहेजें,पेज,लेख,लिंक,पसंदीदा,फ़ोल्डर,सूची,पढ़ना,safari,एक्सटेंशन,सिंक,व्यवस्थित",
+  "marketingUrl": "https://amine2233.github.io/astro-applications/en/markpages/",
+  "promotionalText": "एक टैप में पेज सहेजें और बाद में पढ़ें। iPhone, iPad और Mac पर फ़ोल्डर, पसंदीदा, खोज और iCloud सिंक।",
+  "supportUrl": "https://amine2233.github.io/astro-applications/en/markpages/help/",
+  "whatsNew": "1.15.0\n• बुकमार्क फ़ुल-स्क्रीन Safari दृश्य में खुलते हैं।\n• Apple Intelligence से सहेजे गए पेजों का सारांश (iOS 26, iPadOS 26, macOS 26)।\n• खोज, आँकड़े और एक्सटेंशन में सुधार।"
+}

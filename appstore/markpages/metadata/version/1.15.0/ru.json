@@ -1,0 +1,8 @@
+{
+  "description": "Сохраните страницу одним касанием и откройте её позже — Markpages это менеджер закладок и приложение для чтения позже для iPhone, iPad и Mac.\n\nКонец потерянным ссылкам, открытым вкладкам и скриншотам того, что вы хотели прочитать.\n\n• Сохраняйте через «Поделиться» в Safari и других приложениях, вставляйте ссылку или используйте расширение Safari на macOS\n• Папки и подпапки со значком и цветом, сортировка по дате или названию и ручной порядок\n• Избранное, пометка «прочитано», поиск по всей библиотеке, статистика\n• Открывайте сохранённые страницы в полноэкранном просмотре Safari\n• Синхронизация iCloud между iPhone, iPad и Mac или локальное хранилище\n• Краткие сводки с Apple Intelligence (iOS 26, iPadOS 26, macOS 26), созданные на устройстве\n\nMarkpages бесплатна.\n\nУсловия использования (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nПолитика конфиденциальности: https://amine2233.github.io/astro-applications/en/markpages/privacy/",
+  "keywords": "сохранить,страницы,статья,ссылка,избранное,папки,список,чтение,safari,расширение,синхронизация",
+  "marketingUrl": "https://amine2233.github.io/astro-applications/en/markpages/",
+  "promotionalText": "Сохраняйте страницы одним касанием и читайте позже. Папки, избранное, поиск и синхронизация iCloud на iPhone, iPad и Mac.",
+  "supportUrl": "https://amine2233.github.io/astro-applications/en/markpages/help/",
+  "whatsNew": "1.15.0\n• Закладки открываются в полноэкранном просмотре Safari.\n• Краткое содержание сохранённых страниц с Apple Intelligence (iOS 26, iPadOS 26, macOS 26).\n• Поиск, статистика и исправления в расширениях."
+}

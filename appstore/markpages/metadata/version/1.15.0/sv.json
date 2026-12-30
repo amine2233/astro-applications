@@ -1,0 +1,8 @@
+{
+  "description": "Spara en sida med en tryckning och öppna den senare – Markpages är en bokmärkeshanterare och read-later-app för iPhone, iPad och Mac.\n\nSlut på förlorade länkar, öppna flikar och skärmbilder av sådant du tänkt läsa.\n\n• Spara via Dela i Safari och andra appar, klistra in en länk eller använd Safari-tillägget på macOS\n• Mappar och undermappar med ikon och färg, sortera efter datum eller titel och manuell ordning\n• Favoriter, läst/oläst, sök i hela biblioteket, statistik\n• Öppna sparade sidor i en Safari-vy på helskärm\n• iCloud-synk mellan iPhone, iPad och Mac eller lokal lagring\n• Sammanfattningar med Apple Intelligence (iOS 26, iPadOS 26, macOS 26), skapade på enheten\n\nMarkpages är gratis.\n\nAnvändarvillkor (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nIntegritetspolicy: https://amine2233.github.io/astro-applications/en/markpages/privacy/",
+  "keywords": "spara,sidor,artikel,länk,favoriter,mappar,lässlista,safari,tillägg,synka,organisera",
+  "marketingUrl": "https://amine2233.github.io/astro-applications/en/markpages/",
+  "promotionalText": "Spara en sida med en tryckning och läs den senare. Mappar, favoriter, sökning och iCloud-synk på iPhone, iPad och Mac.",
+  "supportUrl": "https://amine2233.github.io/astro-applications/en/markpages/help/",
+  "whatsNew": "1.15.0\n• Bokmärken öppnas i en Safari-vy på helskärm.\n• Sammanfatta sparade sidor med Apple Intelligence (iOS 26, iPadOS 26, macOS 26).\n• Sökning, statistik och rättningar i tilläggen."
+}

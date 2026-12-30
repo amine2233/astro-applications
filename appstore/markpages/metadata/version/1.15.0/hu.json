@@ -1,0 +1,8 @@
+{
+  "description": "Ments el egy oldalt egy érintéssel, és nyisd meg később – a Markpages könyvjelző-kezelő és később olvasom alkalmazás iPhone, iPad és Mac készülékekre.\n\nVége az elveszett linkeknek, a nyitott lapoknak és a megőrzött képernyőképeknek.\n\n• Ments a Safari és más appok Megosztásából, illessz be linket, vagy használd a Safari-bővítményt macOS-en\n• Ikonnal és színnel ellátott mappák és almappák, dátum vagy cím szerinti és kézi rendezés\n• Kedvencek, olvasottnak jelölés, keresés a teljes könyvtárban, statisztikák\n• Nyisd meg a mentett oldalakat teljes képernyős Safari nézetben\n• iCloud-szinkron iPhone, iPad és Mac között, vagy helyi tárhely\n• Összefoglalók Apple Intelligence-szel (iOS 26, iPadOS 26, macOS 26), az eszközön generálva\n\nA Markpages ingyenes.\n\nFelhasználási feltételek (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nAdatvédelmi irányelvek: https://amine2233.github.io/astro-applications/en/markpages/privacy/",
+  "keywords": "mentes,oldalak,cikk,link,kedvenc,mappak,lista,olvasas,safari,bovitmeny,szinkron,rendezes",
+  "marketingUrl": "https://amine2233.github.io/astro-applications/en/markpages/",
+  "promotionalText": "Ments el egy oldalt egy érintéssel, és olvasd el később. Mappák, kedvencek, keresés és iCloud-szinkron iPhone, iPad és Mac készüléken.",
+  "supportUrl": "https://amine2233.github.io/astro-applications/en/markpages/help/",
+  "whatsNew": "1.15.0\n• A könyvjelzők teljes képernyős Safari nézetben nyílnak meg.\n• Foglald össze a mentett oldalakat Apple Intelligence-szel (iOS 26, iPadOS 26, macOS 26).\n• Keresés, statisztikák és javítások a bővítményekben."
+}

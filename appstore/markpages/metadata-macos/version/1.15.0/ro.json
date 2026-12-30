@@ -1,0 +1,8 @@
+{
+  "description": "Salvează o pagină dintr-o atingere și deschide-o mai târziu — Markpages este un manager de marcaje și o aplicație de citit mai târziu pentru iPhone, iPad și Mac.\n\nGata cu linkurile pierdute, filele deschise și capturile de ecran ale lucrurilor pe care voiai să le citești.\n\n• Salvează din Partajare în Safari și în alte aplicații, lipește un link sau folosește extensia Safari pe macOS\n• Dosare și subdosare cu pictogramă și culoare, sortare după dată sau titlu și ordine manuală\n• Favorite, marcare ca citit, căutare în toată biblioteca, statistici\n• Deschide paginile salvate într-o vizualizare Safari pe tot ecranul\n• Sincronizare iCloud între iPhone, iPad și Mac sau stocare locală\n• Rezumate cu Apple Intelligence (iOS 26, iPadOS 26, macOS 26), generate pe dispozitiv\n\nMarkpages este gratuită.\n\nTermeni de utilizare (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPolitica de confidențialitate: https://amine2233.github.io/astro-applications/en/markpages/privacy/",
+  "keywords": "salvare,pagini,articol,link,favorite,dosare,lista,citire,safari,extensie,sincronizare",
+  "marketingUrl": "https://amine2233.github.io/astro-applications/en/markpages/",
+  "promotionalText": "Salvează o pagină dintr-o atingere și citește-o mai târziu. Dosare, favorite, căutare și sincronizare iCloud pe iPhone, iPad și Mac.",
+  "supportUrl": "https://amine2233.github.io/astro-applications/en/markpages/help/",
+  "whatsNew": "1.15.0\n• Marcajele se deschid într-o vizualizare Safari pe tot ecranul.\n• Rezumă paginile salvate cu Apple Intelligence (iOS 26, iPadOS 26, macOS 26).\n• Căutare, statistici și remedieri în extensii."
+}

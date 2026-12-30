@@ -1,0 +1,8 @@
+{
+  "description": "એક ટૅપમાં પૃષ્ઠ સાચવો અને પછી ખોલો — Markpages iPhone, iPad અને Mac માટે બુકમાર્ક મેનેજર અને પછી વાંચવાની એપ છે.\n\nખોવાયેલી લિંક, ખૂલેલા ટૅબ અને વાંચવાની વસ્તુઓના સ્ક્રીનશૉટ હવે નહીં.\n\n• Safari અને અન્ય એપમાં શેરમાંથી સાચવો, લિંક પેસ્ટ કરો કે macOS પર Safari એક્સટેન્શન વાપરો\n• આઇકન અને રંગ સાથે ફોલ્ડર અને સબફોલ્ડર, તારીખ કે શીર્ષકથી ક્રમ, અને હાથે ક્રમ\n• મનપસંદ, વંચાયું ચિહ્નિત કરો, આખી લાઇબ્રેરીમાં શોધ, આંકડા\n• સાચવેલા પૃષ્ઠો સંપૂર્ણ સ્ક્રીન Safari દૃશ્યમાં ખોલો\n• iPhone, iPad અને Mac વચ્ચે iCloud સિંક કે લોકલ સ્ટોરેજ\n• Apple Intelligenceથી સારાંશ (iOS 26, iPadOS 26, macOS 26), ડિવાઇસ પર બને\n\nMarkpages મફત છે.\n\nઉપયોગની શરતો (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nગોપનીયતા નીતિ: https://amine2233.github.io/astro-applications/en/markpages/privacy/",
+  "keywords": "સાચવો,પૃષ્ઠ,લેખ,લિંક,મનપસંદ,ફોલ્ડર,યાદી,વાંચન,safari,એક્સટેન્શન,સિંક",
+  "marketingUrl": "https://amine2233.github.io/astro-applications/en/markpages/",
+  "promotionalText": "એક ટૅપમાં પૃષ્ઠ સાચવો અને પછી વાંચો. iPhone, iPad અને Mac પર ફોલ્ડર, મનપસંદ, શોધ અને iCloud સિંક.",
+  "supportUrl": "https://amine2233.github.io/astro-applications/en/markpages/help/",
+  "whatsNew": "1.15.0\n• બુકમાર્ક સંપૂર્ણ સ્ક્રીન Safari દૃશ્યમાં ખૂલે છે.\n• Apple Intelligenceથી સાચવેલા પૃષ્ઠોનો સારાંશ (iOS 26, iPadOS 26, macOS 26).\n• શોધ, આંકડા અને એક્સટેન્શનમાં સુધારા."
+}

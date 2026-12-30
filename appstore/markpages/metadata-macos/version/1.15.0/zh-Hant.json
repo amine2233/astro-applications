@@ -1,0 +1,8 @@
+{
+  "description": "一鍵儲存網頁，稍後開啟——Markpages 是適用於 iPhone、iPad 與 Mac 的書籤管理與稍後閱讀 App。\n\n不再有遺失的連結、開著的標籤頁，以及想讀卻沒讀的截圖。\n\n• 透過 Safari 和其他 App 的分享儲存、貼上連結，或在 macOS 上使用 Safari 擴充功能\n• 附圖示和顏色的資料夾與子資料夾，依日期或標題排序，也可手動排列\n• 收藏、標記已讀、搜尋整個資料庫、統計\n• 在 Safari 全螢幕檢視中開啟已儲存的網頁\n• iPhone、iPad 與 Mac 之間的 iCloud 同步，或本機儲存\n• Apple Intelligence 摘要（iOS 26、iPadOS 26、macOS 26），於裝置上產生\n\nMarkpages 免費。\n\n使用條款 (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\n隱私權政策: https://amine2233.github.io/astro-applications/en/markpages/privacy/",
+  "keywords": "儲存,網頁,文章,連結,收藏,資料夾,清單,閱讀,safari,擴充功能,同步,整理,離線,筆記,分享,標籤,閱讀器,新聞",
+  "marketingUrl": "https://amine2233.github.io/astro-applications/en/markpages/",
+  "promotionalText": "一鍵儲存網頁，稍後再讀。支援資料夾、收藏、搜尋與 iCloud 同步，iPhone、iPad 和 Mac 均可使用。",
+  "supportUrl": "https://amine2233.github.io/astro-applications/en/markpages/help/",
+  "whatsNew": "1.15.0\n• 書籤會在 Safari 全螢幕檢視中開啟。\n• 以 Apple Intelligence 摘要已儲存的網頁（iOS 26、iPadOS 26、macOS 26）。\n• 搜尋、統計，以及擴充功能修正。"
+}

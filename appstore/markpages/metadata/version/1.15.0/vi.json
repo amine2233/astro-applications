@@ -1,0 +1,8 @@
+{
+  "description": "Lưu một trang chỉ với một lần chạm và mở sau — Markpages là công cụ quản lý dấu trang và ứng dụng đọc sau cho iPhone, iPad và Mac.\n\nKhông còn liên kết bị thất lạc, thẻ còn mở và ảnh chụp màn hình những gì bạn định đọc.\n\n• Lưu từ Chia sẻ trong Safari và ứng dụng khác, dán liên kết hoặc dùng tiện ích Safari trên macOS\n• Thư mục và thư mục con có biểu tượng và màu, sắp xếp theo ngày hoặc tiêu đề, và sắp xếp thủ công\n• Yêu thích, đánh dấu đã đọc, tìm kiếm toàn bộ thư viện, thống kê\n• Mở trang đã lưu trong chế độ xem Safari toàn màn hình\n• Đồng bộ iCloud giữa iPhone, iPad và Mac hoặc lưu trên thiết bị\n• Tóm tắt với Apple Intelligence (iOS 26, iPadOS 26, macOS 26), tạo ngay trên thiết bị\n\nMarkpages miễn phí.\n\nĐiều khoản sử dụng (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nChính sách quyền riêng tư: https://amine2233.github.io/astro-applications/en/markpages/privacy/",
+  "keywords": "lưu,trang,bài viết,liên kết,yêu thích,thư mục,danh sách,đọc,safari,tiện ích,đồng bộ",
+  "marketingUrl": "https://amine2233.github.io/astro-applications/en/markpages/",
+  "promotionalText": "Lưu một trang chỉ với một lần chạm và đọc sau. Thư mục, yêu thích, tìm kiếm và đồng bộ iCloud trên iPhone, iPad và Mac.",
+  "supportUrl": "https://amine2233.github.io/astro-applications/en/markpages/help/",
+  "whatsNew": "1.15.0\n• Dấu trang mở trong chế độ xem Safari toàn màn hình.\n• Tóm tắt trang đã lưu với Apple Intelligence (iOS 26, iPadOS 26, macOS 26).\n• Tìm kiếm, thống kê và sửa lỗi trong tiện ích."
+}

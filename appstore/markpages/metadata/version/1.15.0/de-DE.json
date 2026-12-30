@@ -1,0 +1,8 @@
+{
+  "description": "Seite mit einem Tipp speichern und später öffnen – Markpages ist ein Lesezeichen-Manager und Read-later-App für iPhone, iPad und Mac.\n\nSchluss mit verlorenen Links, offenen Tabs und Screenshots von Dingen, die Sie lesen wollten.\n\n• Speichern über Teilen in Safari und anderen Apps, Link einfügen oder Safari-Erweiterung auf dem Mac\n• Ordner und Unterordner mit Symbol und Farbe, Sortierung und manuelle Reihenfolge\n• Favoriten, gelesen/ungelesen markieren, Bibliothek durchsuchen, Statistiken\n• Gespeicherte Seiten in einer Safari-Vollbildansicht öffnen\n• iCloud-Sync zwischen iPhone, iPad und Mac oder lokaler Speicher\n• Zusammenfassungen mit Apple Intelligence (iOS 26, iPadOS 26, macOS 26), auf dem Gerät erzeugt\n\nMarkpages ist kostenlos.\n\nNutzungsbedingungen (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nDatenschutzerklärung: https://amine2233.github.io/astro-applications/en/markpages/privacy/",
+  "keywords": "artikel,webseite,speichern,ordner,leseliste,favoriten,safari,extension,sync,offline,notizen,text",
+  "marketingUrl": "https://amine2233.github.io/astro-applications/en/markpages/",
+  "promotionalText": "Seiten mit einem Tipp speichern und später lesen. Ordner, Favoriten, Suche und iCloud-Sync auf iPhone, iPad und Mac.",
+  "supportUrl": "https://amine2233.github.io/astro-applications/en/markpages/help/",
+  "whatsNew": "1.15.0\n• Lesezeichen öffnen sich in einer Safari-Vollbildansicht.\n• Gespeicherte Seiten mit Apple Intelligence zusammenfassen (iOS 26, iPadOS 26, macOS 26).\n• Suche, Statistiken und Fehlerbehebungen bei den Erweiterungen."
+}

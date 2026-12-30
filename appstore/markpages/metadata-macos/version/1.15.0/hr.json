@@ -1,0 +1,8 @@
+{
+  "description": "Spremite stranicu jednim dodirom i otvorite je kasnije — Markpages je upravitelj favorita i aplikacija za kasnije čitanje za iPhone, iPad i Mac.\n\nKraj izgubljenim vezama, otvorenim karticama i snimkama zaslona stvari koje ste htjeli pročitati.\n\n• Spremajte kroz Podijeli u Safariju i drugim aplikacijama, zalijepite poveznicu ili koristite Safari proširenje na macOS-u\n• Mape i podmape s ikonom i bojom, sortiranje po datumu ili naslovu i ručni raspored\n• Favoriti, označavanje kao pročitano, pretraga cijele biblioteke, statistika\n• Otvarajte spremljene stranice u Safari prikazu preko cijelog zaslona\n• iCloud sinkronizacija između iPhonea, iPada i Maca ili lokalna pohrana\n• Sažeci s Apple Intelligence (iOS 26, iPadOS 26, macOS 26), stvoreni na uređaju\n\nMarkpages je besplatan.\n\nUvjeti korištenja (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPolitika privatnosti: https://amine2233.github.io/astro-applications/en/markpages/privacy/",
+  "keywords": "spremiti,stranice,clanak,poveznica,omiljeno,mape,popis,citanje,safari,prosirenje,sinkronizacija",
+  "marketingUrl": "https://amine2233.github.io/astro-applications/en/markpages/",
+  "promotionalText": "Spremite stranicu jednim dodirom i pročitajte je kasnije. Mape, favoriti, pretraga i iCloud sinkronizacija na iPhoneu, iPadu i Macu.",
+  "supportUrl": "https://amine2233.github.io/astro-applications/en/markpages/help/",
+  "whatsNew": "1.15.0\n• Favoriti se otvaraju u Safari prikazu preko cijelog zaslona.\n• Sažmite spremljene stranice s Apple Intelligence (iOS 26, iPadOS 26, macOS 26).\n• Pretraga, statistika i ispravci u proširenjima."
+}

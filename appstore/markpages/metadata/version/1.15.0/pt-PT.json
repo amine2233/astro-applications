@@ -1,0 +1,8 @@
+{
+  "description": "Guarde uma página com um toque e abra-a mais tarde: Markpages é um gestor de marcadores e aplicação de ler mais tarde para iPhone, iPad e Mac.\n\nFim das ligações perdidas, dos separadores abertos e das capturas de ecrã de coisas que queria ler.\n\n• Guarde a partir de Partilhar no Safari e noutras apps, cole uma ligação ou use a extensão Safari no macOS\n• Pastas e subpastas com ícone e cor, ordenação por data ou título e ordem manual\n• Favoritos, marcar como lido, pesquisa em toda a biblioteca, estatísticas\n• Abra páginas guardadas numa vista Safari em ecrã inteiro\n• Sincronização iCloud entre iPhone, iPad e Mac ou armazenamento local\n• Resumos com o Apple Intelligence (iOS 26, iPadOS 26, macOS 26), gerados no dispositivo\n\nO Markpages é gratuito.\n\nTermos de utilização (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPolítica de privacidade: https://amine2233.github.io/astro-applications/en/markpages/privacy/",
+  "keywords": "guardar,paginas,artigo,ligacao,favoritos,pastas,lista,leitura,safari,extensao,sincronizar,organizar",
+  "marketingUrl": "https://amine2233.github.io/astro-applications/en/markpages/",
+  "promotionalText": "Guarde uma página com um toque e leia-a mais tarde. Pastas, favoritos, pesquisa e sincronização iCloud no iPhone, iPad e Mac.",
+  "supportUrl": "https://amine2233.github.io/astro-applications/en/markpages/help/",
+  "whatsNew": "1.15.0\n• Os favoritos abrem numa vista Safari em ecrã inteiro.\n• Resuma páginas guardadas com o Apple Intelligence (iOS 26, iPadOS 26, macOS 26).\n• Pesquisa, estatísticas e correções nas extensões."
+}
