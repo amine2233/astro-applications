@@ -1,0 +1,8 @@
+{
+  "description": "创建像品牌一样的二维码，而不是普通的条形码。\n\nQR Editor 是一款适用于 iPhone、iPad 和 Mac 的二维码生成与设计工具。为网站、链接或社交主页创建自定义二维码，用颜色、渐变和形状自由排版，每一步修改都能实时预览。\n\n自由设计\n• 纯色或渐变\n• 自定义圆点、定位点、边角和留白的形状\n• 设计时实时预览\n\n不止是链接\n• 网站 / 链接\n• 社交主页\n\n导出与分享\n• 导出 PNG、PDF 或 SVG，适用于印刷和网页\n• 直接在 App 内分享\n\n二维码随处可用\n• 在 iPhone、iPad 和 Mac 之间通过 iCloud 同步\n• 所有二维码集中在一个资料库\n\n适合名片、传单、菜单和品牌使用的简洁二维码生成器。\n\n免费开始使用，可选会员（按月、按年或一次性终身购买）可解锁高级样式和不限数量的二维码。\n\n使用条款 (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\n隐私政策: https://amine2233.github.io/astro-applications/en/qr-editor/privacy/",
+  "keywords": "制作,生成,生成器,设计,链接,网址,网站,个人主页,名片,菜单,渐变,颜色,形状,svg,pdf,png,分享,海报,印刷,品牌,企业,编辑,定制",
+  "marketingUrl": "https://amine2233.github.io/astro-applications/en/qr-editor/",
+  "promotionalText": "用颜色、渐变和形状设计自定义二维码。支持链接和社交主页。可导出 PNG、PDF 或 SVG。",
+  "supportUrl": "https://amine2233.github.io/astro-applications/en/qr-editor/help/",
+  "whatsNew": "界面与性能改进。"
+}

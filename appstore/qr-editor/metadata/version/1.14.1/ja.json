@@ -1,0 +1,8 @@
+{
+  "description": "ブランドらしいQRコードを作成。バーコードではなく、あなたのデザインで。\n\nQR EditorはiPhone、iPad、Mac向けのQRコード作成・デザインアプリです。ウェブサイト、リンク、SNSプロフィール用のQRコードを作成し、色やグラデーション、形でカスタマイズ。変更はその場でライブプレビューに反映されます。\n\n自由にデザイン\n• 単色またはグラデーション\n• ドットや目、角、余白の形をカスタマイズ\n• デザインしながらライブプレビュー\n\nリンクだけではありません\n• ウェブサイト / URL\n• SNSプロフィール\n\n書き出して共有\n• 印刷用・Web用にPNG、PDF、SVGで書き出し\n• アプリから直接共有\n\nQRコードをどこでも\n• iPhone、iPad、Mac間でiCloud同期\n• すべてのQRコードを1つのライブラリに\n\n名刺、チラシ、メニュー、ブランドに使えるシンプルなQRコード作成アプリ。\n\n無料で始められ、プレミアムスタイルと無制限のQRコードを解放するメンバーシップ（月額・年額・買い切り）はオプションです。\n\n利用規約（EULA）: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nプライバシーポリシー: https://amine2233.github.io/astro-applications/en/qr-editor/privacy/",
+  "keywords": "作成,生成,メーカー,デザイン,リンク,url,サイト,プロフィール,名刺,メニュー,グラデーション,色,形,svg,pdf,png,共有,チラシ,印刷,ブランド,企業,編集",
+  "marketingUrl": "https://amine2233.github.io/astro-applications/en/qr-editor/",
+  "promotionalText": "色・グラデーション・形でQRコードをデザイン。リンクやSNSプロフィールに対応。PNG、PDF、SVGで書き出せます。",
+  "supportUrl": "https://amine2233.github.io/astro-applications/en/qr-editor/help/",
+  "whatsNew": "インターフェイスとパフォーマンスを改善しました。"
+}

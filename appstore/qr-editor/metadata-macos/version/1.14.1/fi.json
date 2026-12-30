@@ -1,0 +1,8 @@
+{
+  "description": "Luo QR-koodeja, jotka näyttävät omalta brändiltäsi eivätkä viivakoodilta.\n\nQR Editor on QR-koodigeneraattori ja -suunnittelutyökalu iPhonelle, iPadille ja Macille. Luo oma QR-koodi verkkosivullesi, linkillesi tai sosiaalisen median profiilillesi, muotoile se väreillä, liukuväreillä ja muodoilla ja katso jokainen muutos reaaliaikaisessa esikatselussa.\n\nOMANNÄKÖISEKSI\n• Tasavärit tai liukuvärit\n• Pisteiden ja silmien, kulmien ja marginaalien muodot\n• Reaaliaikainen esikatselu suunnittelun aikana\n\nMUUTAKIN KUIN LINKEJÄ\n• Verkkosivu / URL\n• Sosiaalinen profiili\n\nVIE JA JAA\n• Vie PNG-, PDF- tai SVG-muodossa tulostusta ja verkkoa varten\n• Jaa suoraan sovelluksesta\n\nKOODISI KAIKKIALLA\n• iCloud-synkronointi iPhonen, iPadin ja Macin välillä\n• Kaikki QR-koodisi yhdessä kirjastossa\n\nHelppo QR-koodityökalu käyntikorteille, lentolehtisille, ruokalistoille ja brändillesi.\n\nAloita ilmaiseksi – valinnainen jäsenyys (kuukausi, vuosi tai kertamaksu elinajaksi) avaa premium-tyylit ja rajoittamattomat QR-koodit.\n\nKäyttöehdot (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nTietosuojakäytäntö: https://amine2233.github.io/astro-applications/en/qr-editor/privacy/",
+  "keywords": "luoda,luonti,linkki,url,verkkosivu,profiili,yritys,brändi,liukuväri,väri,muoto,svg,pdf,png,jako",
+  "marketingUrl": "https://amine2233.github.io/astro-applications/en/qr-editor/",
+  "promotionalText": "Luo omia QR-koodeja väreillä, liukuväreillä ja muodoilla. Linkit ja sosiaaliset profiilit. Vie PNG-, PDF- tai SVG-muodossa.",
+  "supportUrl": "https://amine2233.github.io/astro-applications/en/qr-editor/help/",
+  "whatsNew": "Käyttöliittymän ja suorituskyvyn parannuksia."
+}

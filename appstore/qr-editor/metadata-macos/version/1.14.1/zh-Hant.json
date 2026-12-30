@@ -1,0 +1,8 @@
+{
+  "description": "建立像品牌一樣的 QR 碼，而不是普通的條碼。\n\nQR Editor 是適用於 iPhone、iPad 與 Mac 的 QR 碼產生與設計工具。為網站、連結或社群個人檔案建立自訂 QR 碼，以顏色、漸層和形狀自由設計，每一步修改都能即時預覽。\n\n自由設計\n• 純色或漸層\n• 自訂圓點、定位點、邊角與留白的形狀\n• 設計時即時預覽\n\n不只是連結\n• 網站 / 連結\n• 社群個人檔案\n\n輸出與分享\n• 輸出 PNG、PDF 或 SVG，用於印刷和網頁\n• 直接從 App 分享\n\nQR 碼無處不在\n• 在 iPhone、iPad 與 Mac 之間透過 iCloud 同步\n• 所有 QR 碼集中在一個資料庫\n\n適合名片、傳單、菜單和品牌的簡易 QR 碼產生器。\n\n免費開始使用，可選購會員資格（每月、每年或一次買斷終身）解鎖高級樣式與無限 QR 碼。\n\n使用條款 (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\n隱私權政策: https://amine2233.github.io/astro-applications/en/qr-editor/privacy/",
+  "keywords": "製作,產生器,設計,連結,網址,網站,個人檔案,名片,菜單,漸層,顏色,形狀,svg,pdf,png,分享,海報,印刷,品牌,企業,編輯,自訂",
+  "marketingUrl": "https://amine2233.github.io/astro-applications/en/qr-editor/",
+  "promotionalText": "以顏色、漸層和形狀設計自訂 QR 碼。支援連結與社群個人檔案。可輸出 PNG、PDF 或 SVG。",
+  "supportUrl": "https://amine2233.github.io/astro-applications/en/qr-editor/help/",
+  "whatsNew": "介面與效能改進。"
+}
