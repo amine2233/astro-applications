@@ -1,0 +1,8 @@
+{
+  "description": "Crea codis QR que s'assemblen a la teva marca, no a un codi de barres.\n\nQR Editor és un generador i dissenyador de codis QR per a iPhone, iPad i Mac. Crea un QR personalitzat per a la teva web, un enllaç o el teu perfil social, dona-li color amb degradats i formes i mira cada canvi a la vista prèvia en directe.\n\n• Colors plans o degradats\n• Formes dels punts i dels ulls, cantonades i marges\n• Vista prèvia en directe mentre dissenyes\n• Exporta en PNG, PDF o SVG per a impressió i web\n• Sincronització iCloud entre iPhone, iPad i Mac\n• Tots els codis QR en una biblioteca\n\nUn generador senzill per a targetes de visita, fulletons, menús i la teva marca.\n\nGratuït per començar, amb una subscripció opcional (mensual, anual o de per vida) que desbloqueja estils premium i QR il·limitats.\n\nCondicions d'ús (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPolítica de privadesa: https://amine2233.github.io/astro-applications/en/qr-editor/privacy/",
+  "keywords": "crear,creador,enllaç,url,web,perfil,negoci,marca,degradat,color,forma,svg,pdf,png,compartir",
+  "marketingUrl": "https://amine2233.github.io/astro-applications/en/qr-editor/",
+  "promotionalText": "Dissenya codis QR personalitzats amb colors, degradats i formes. Enllaços i perfils socials. Exporta en PNG, PDF o SVG.",
+  "supportUrl": "https://amine2233.github.io/astro-applications/en/qr-editor/help/",
+  "whatsNew": "Millores de la interfície i del rendiment."
+}

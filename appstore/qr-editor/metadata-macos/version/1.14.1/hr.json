@@ -1,0 +1,8 @@
+{
+  "description": "Izradite QR kodove koji izgledaju kao vaš brend, a ne kao crtični kod.\n\nQR Editor je generator i dizajner QR kodova za iPhone, iPad i Mac. Izradite vlastiti QR kod za web, link ili profil, oblikujte ga bojama, gradijentima i oblicima i gledajte svaku promjenu uživo.\n\n• Pune boje ili gradijenti\n• Vlastiti oblici točkica i očiju, kutova i margina\n• Prikaz uživo tijekom dizajna\n• Izvoz u PNG, PDF ili SVG za tisak i web\n• iCloud sinkronizacija između iPhonea, iPada i Maca\n• Svi QR kodovi u jednoj biblioteci\n\nJednostavan generator QR kodova za posjetnice, letke, jelovnike i vaš brend.\n\nBesplatno za početak, s opcionalnom pretplatom (mjesečna, godišnja ili doživotna) koja otključava premium stilove i neograničene QR kodove.\n\nUvjeti korištenja (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPolitika privatnosti: https://amine2233.github.io/astro-applications/en/qr-editor/privacy/",
+  "keywords": "izrada,generator,link,url,web,profil,posao,brend,gradijent,boja,oblik,svg,pdf,png,dijeljenje",
+  "marketingUrl": "https://amine2233.github.io/astro-applications/en/qr-editor/",
+  "promotionalText": "Izradite vlastite QR kodove s bojama, gradijentima i oblicima. Linkovi i profili. Izvoz u PNG, PDF ili SVG.",
+  "supportUrl": "https://amine2233.github.io/astro-applications/en/qr-editor/help/",
+  "whatsNew": "Poboljšanja sučelja i performansi."
+}

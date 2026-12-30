@@ -1,0 +1,8 @@
+{
+  "description": "Tạo mã QR trông giống thương hiệu của bạn, không phải mã vạch.\n\nQR Editor là công cụ tạo và thiết kế mã QR cho iPhone, iPad và Mac. Tạo mã QR cho trang web, liên kết hoặc hồ sơ của bạn, trang trí bằng màu sắc, chuyển màu và hình dạng, và xem mọi thay đổi ngay trong bản xem trước.\n\n• Màu đơn hoặc chuyển màu\n• Hình dạng điểm và mắt, góc và lề tùy chỉnh\n• Xem trước trực tiếp khi thiết kế\n• Xuất PNG, PDF hoặc SVG để in và dùng trên web\n• Đồng bộ iCloud giữa iPhone, iPad và Mac\n• Mọi mã QR trong một thư viện\n\nCông cụ tạo mã QR đơn giản cho danh thiếp, tờ rơi, thực đơn và thương hiệu của bạn.\n\nMiễn phí để bắt đầu, với gói thành viên tùy chọn (tháng, năm hoặc mua một lần trọn đời) mở khóa kiểu cao cấp và mã QR không giới hạn.\n\nĐiều khoản sử dụng (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nChính sách quyền riêng tư: https://amine2233.github.io/astro-applications/en/qr-editor/privacy/",
+  "keywords": "url,trang web,hồ sơ,doanh nghiệp,thương hiệu,chuyển màu,màu sắc,hình dạng,svg,pdf,png,chia sẻ",
+  "marketingUrl": "https://amine2233.github.io/astro-applications/en/qr-editor/",
+  "promotionalText": "Thiết kế mã QR tùy chỉnh với màu sắc, chuyển màu và hình dạng. Liên kết và hồ sơ. Xuất PNG, PDF hoặc SVG.",
+  "supportUrl": "https://amine2233.github.io/astro-applications/en/qr-editor/help/",
+  "whatsNew": "Cải thiện giao diện và hiệu năng."
+}

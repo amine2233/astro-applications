@@ -1,0 +1,8 @@
+{
+  "description": "สร้าง QR Code ที่ดูเหมือนแบรนด์ของคุณ ไม่ใช่แค่บาร์โค้ด\n\nQR Editor คือแอปสร้างและออกแบบ QR Code สำหรับ iPhone, iPad และ Mac สร้าง QR Code สำหรับเว็บไซต์ ลิงก์ หรือโปรไฟล์โซเชียล ตกแต่งด้วยสี ไล่สี และรูปทรง แล้วดูการเปลี่ยนแปลงทันทีในหน้าตัวอย่าง\n\n• สีทึบหรือไล่สี\n• รูปทรงจุดและตา มุม และระยะขอบแบบกำหนดเอง\n• ตัวอย่างทันทีขณะออกแบบ\n• ส่งออกเป็น PNG, PDF หรือ SVG สำหรับการพิมพ์และเว็บ\n• ซิงก์ iCloud ระหว่าง iPhone, iPad และ Mac\n• QR Code ทั้งหมดในคลังเดียว\n\nแอปสร้าง QR Code ง่าย ๆ สำหรับนามบัตร ใบปลิว เมนู และแบรนด์ของคุณ\n\nเริ่มต้นฟรี พร้อมสมาชิกแบบเลือกได้ (รายเดือน รายปี หรือชำระครั้งเดียวตลอดชีพ) ที่ปลดล็อกสไตล์พรีเมียมและ QR Code ไม่จำกัด\n\nข้อกำหนดการใช้งาน (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nนโยบายความเป็นส่วนตัว: https://amine2233.github.io/astro-applications/en/qr-editor/privacy/",
+  "keywords": "สร้าง,ตัวสร้าง,ลิงก์,url,เว็บไซต์,โปรไฟล์,ธุรกิจ,แบรนด์,ไล่สี,สี,รูปทรง,svg,pdf,png,แชร์",
+  "marketingUrl": "https://amine2233.github.io/astro-applications/en/qr-editor/",
+  "promotionalText": "ออกแบบ QR Code แบบกำหนดเองด้วยสี ไล่สี และรูปทรง รองรับลิงก์และโปรไฟล์ ส่งออกเป็น PNG, PDF หรือ SVG",
+  "supportUrl": "https://amine2233.github.io/astro-applications/en/qr-editor/help/",
+  "whatsNew": "ปรับปรุงอินเทอร์เฟซและประสิทธิภาพ"
+}

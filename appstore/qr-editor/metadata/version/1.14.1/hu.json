@@ -1,0 +1,8 @@
+{
+  "description": "Készíts QR-kódokat, amelyek a márkádhoz hasonlítanak, nem egy vonalkódhoz.\n\nA QR Editor QR-kód generátor és tervező iPhone, iPad és Mac készülékekre. Készíts egyedi QR-kódot a weboldaladhoz, linkhez vagy profilodhoz, formázd színekkel, színátmenetekkel és formákkal, és minden változást élő előnézetben kövess.\n\n• Tömör színek vagy színátmenetek\n• Egyedi pont- és szemformák, sarkok és margók\n• Élő előnézet tervezés közben\n• Export PNG, PDF vagy SVG formában nyomtatáshoz és webhez\n• iCloud-szinkron iPhone, iPad és Mac között\n• Minden QR-kódod egy könyvtárban\n\nEgyszerű QR-kód készítő névjegykártyákhoz, szórólapokhoz, étlapokhoz és a márkádhoz.\n\nIngyenesen kezdhető, opcionális tagsággal (havi, éves vagy élethosszig tartó) amely prémium stílusokat és korlátlan QR-kódot old fel.\n\nFelhasználási feltételek (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nAdatvédelmi irányelvek: https://amine2233.github.io/astro-applications/en/qr-editor/privacy/",
+  "keywords": "generátor,link,url,weboldal,profil,vállalkozás,márka,színátmenet,szín,forma,svg,pdf,png,megosztás",
+  "marketingUrl": "https://amine2233.github.io/astro-applications/en/qr-editor/",
+  "promotionalText": "Tervezz egyedi QR-kódokat színekkel, színátmenetekkel és formákkal. Linkek és profilok. Export PNG, PDF vagy SVG formában.",
+  "supportUrl": "https://amine2233.github.io/astro-applications/en/qr-editor/help/",
+  "whatsNew": "Felület és teljesítmény javítása."
+}
