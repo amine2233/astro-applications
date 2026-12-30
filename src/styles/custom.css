@@ -89,3 +89,7 @@
 .app-card--qr-editor {
   --app-color: var(--sl-color-red);
 }
+
+.app-card--subtitle-ia {
+  --app-color: var(--sl-color-purple);
+}

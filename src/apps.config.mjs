@@ -16,4 +16,9 @@ export const apps = [
     name: 'QR Editor',
     nameFr: 'QR Editor',
   },
+  {
+    slug: 'subtitle-ia',
+    name: 'Subtitles',
+    nameFr: 'Sous-titres',
+  },
 ];
