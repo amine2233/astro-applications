@@ -25,7 +25,7 @@ Reworded hints need a device with Apple Intelligence turned on. Otherwise the ap
 
 ### How do I restore Sudoku Pro?
 
-Open **Settings › Store › Restore purchases** in the app.
+Open **Settings › Sudoku Pro › Restore purchases** in the app.
 
 ### How do I cancel my subscription?
 

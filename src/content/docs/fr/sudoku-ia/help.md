@@ -25,7 +25,7 @@ La reformulation demande un appareil compatible avec Apple Intelligence activé.
 
 ### Comment restaurer Sudoku Pro ?
 
-Ouvrez **Réglages › Boutique › Restaurer les achats** dans l'app.
+Ouvrez **Réglages › Sudoku Pro › Restaurer les achats** dans l'app.
 
 ### Comment résilier mon abonnement ?
 
