@@ -21,4 +21,9 @@ export const apps = [
     name: 'Subtitles',
     nameFr: 'Sous-titres',
   },
+  {
+    slug: 'sudoku-ia',
+    name: 'Sudoku IA',
+    nameFr: 'Sudoku IA',
+  },
 ];
