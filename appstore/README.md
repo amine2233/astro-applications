@@ -8,6 +8,7 @@ Versioned App Store listing text for each app, pulled from App Store Connect wit
 | QR Editor | `6756280738` | `fr.intech-consulting.qrcodeeditor` | iOS + macOS |
 | Markpages | `6478444959` | `fr.intech-consulting.markpages` | iOS + macOS |
 | Link Clipper | `6747817430` | `fr.intech-consulting.copytomarkdownlink` | macOS |
+| Sudoku IA | `6854747398` | `fr.intech-consulting.sudoku-ia` | iOS + macOS |
 
 ## Layout
 
