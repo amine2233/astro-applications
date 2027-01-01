@@ -42,4 +42,4 @@ Tap **Exporter** to:
 
 ## Free and Pro
 
-You can create up to **2 videos of 1:30 each** for free. **Subtitles Pro** removes the limits with a monthly or yearly subscription. See [Terms of use](./eula/) for subscription details, or **Settings › Restore purchases** if you already subscribed.
+Your **1st video is a gift** with every Pro feature, then you can create a **2nd video of up to 1:30** for free. **Subtitles Pro** removes the limits with a monthly or yearly subscription. See [Terms of use](./eula/) for subscription details, or **Settings › Restore purchases** if you already subscribed.

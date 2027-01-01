@@ -21,10 +21,11 @@ appVersion: "1.0.0"
 
 ## Availability
 
-iPhone, iPad and Mac — free to try (up to 2 videos of 1:30 each), with optional Pro subscriptions.
+iPhone, iPad and Mac — free to try (your 1st video is a gift with every Pro feature, then a 2nd video of up to 1:30; the free version shows ads on iPhone and iPad), with optional ad-free Pro subscriptions.
 
 ## Links
 
+- [Download on the App Store](https://apps.apple.com/app/id6853111520)
 - [Getting started](./usage/)
 - [Help & support](./help/)
 - [Privacy policy](./privacy/)

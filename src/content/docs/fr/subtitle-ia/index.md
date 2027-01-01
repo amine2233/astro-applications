@@ -21,10 +21,11 @@ appVersion: "1.0.0"
 
 ## Disponibilité
 
-iPhone, iPad et Mac — gratuit à essayer (jusqu'à 2 vidéos de 1:30 chacune), avec un abonnement Pro optionnel.
+iPhone, iPad et Mac — gratuit à essayer (1re vidéo offerte avec toutes les fonctions Pro, puis une 2e vidéo de 1 min 30 maximum ; publicités dans la version gratuite sur iPhone et iPad), avec un abonnement Pro optionnel sans publicité.
 
 ## Liens
 
+- [Télécharger sur l'App Store](https://apps.apple.com/fr/app/id6853111520)
 - [Prise en main](./usage/)
 - [Aide & support](./help/)
 - [Politique de confidentialité](./privacy/)
