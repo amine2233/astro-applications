@@ -93,3 +93,11 @@
 .app-card--subtitle-ia {
   --app-color: var(--sl-color-purple);
 }
+
+.app-card--sudoku-ia {
+  --app-color: var(--sl-color-orange);
+}
+
+.app-card--quizlounge {
+  --app-color: var(--sl-color-blue);
+}
