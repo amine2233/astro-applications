@@ -12,7 +12,7 @@ complété par les conditions ci-dessous.
 
 ## Abonnement Pro
 
-- Sous-titres est téléchargeable gratuitement. La version gratuite permet jusqu'à **2 vidéos de 1:30 chacune**. Des vidéos illimitées et les fonctions Pro sont disponibles via un abonnement **Pro** à renouvellement automatique (mensuel ou annuel).
+- Sous-titres est téléchargeable gratuitement. La version gratuite permet **2 vidéos** : la 1re est offerte avec toutes les fonctions Pro, la 2e est limitée à **1 min 30**. Sur iPhone et iPad, la version gratuite affiche des publicités. Des vidéos illimitées et les fonctions Pro sont disponibles via un abonnement **Pro** à renouvellement automatique (mensuel ou annuel).
 - Le paiement est débité de votre compte Apple ID à la confirmation de l'achat.
 - Les abonnements se renouvellent automatiquement sauf annulation au moins 24 heures avant la fin de la période en cours.
 - Gérez ou annulez votre abonnement à tout moment dans **Réglages › [votre nom] › Abonnements**.

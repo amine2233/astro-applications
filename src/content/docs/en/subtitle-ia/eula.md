@@ -12,7 +12,7 @@ completed by the terms below.
 
 ## Pro subscription
 
-- Subtitles is free to download. The free version allows up to **2 videos of 1:30 each**. Unlimited videos and Pro features are available through an optional **Pro** auto-renewing subscription (monthly or yearly).
+- Subtitles is free to download. The free version allows **2 videos**: the 1st is a gift with every Pro feature, the 2nd is limited to **1:30**. On iPhone and iPad, the free version shows ads. Unlimited videos and Pro features are available through an optional **Pro** auto-renewing subscription (monthly or yearly).
 - Payment is charged to your Apple ID at confirmation of purchase.
 - Subscriptions renew automatically unless cancelled at least 24 hours before the end of the current period.
 - Manage or cancel your subscription any time in **Settings › [your name] › Subscriptions**.

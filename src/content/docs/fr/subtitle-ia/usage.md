@@ -42,4 +42,4 @@ Touchez **Exporter** pour :
 
 ## Gratuit et Pro
 
-Vous pouvez créer jusqu'à **2 vidéos de 1:30** gratuitement. **Sous-titres Pro** supprime les limites avec un abonnement mensuel ou annuel. Voir les [conditions d'utilisation](./eula/) pour les abonnements, ou **Réglages › Restaurer les achats** si vous êtes déjà abonné.
+Votre **1re vidéo est offerte** avec toutes les fonctions Pro, puis vous pouvez créer une **2e vidéo de 1 min 30 maximum** gratuitement. **Sous-titres Pro** supprime les limites avec un abonnement mensuel ou annuel. Voir les [conditions d'utilisation](./eula/) pour les abonnements, ou **Réglages › Restaurer les achats** si vous êtes déjà abonné.
