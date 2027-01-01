@@ -9,6 +9,7 @@ Versioned App Store listing text for each app, pulled from App Store Connect wit
 | Markpages | `6478444959` | `fr.intech-consulting.markpages` | iOS + macOS |
 | Link Clipper | `6747817430` | `fr.intech-consulting.copytomarkdownlink` | macOS |
 | Sudoku IA | `6854747398` | `fr.intech-consulting.sudoku-ia` | iOS + macOS |
+| PassApplication | `1671413968` | `com.intech-consulting.PassApplication` | macOS |
 
 ## Layout
 

@@ -31,4 +31,9 @@ export const apps = [
     name: 'QuizLounge',
     nameFr: 'QuizLounge',
   },
+  {
+    slug: 'pass-application',
+    name: 'PassApplication',
+    nameFr: 'PassApplication',
+  },
 ];
