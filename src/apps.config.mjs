@@ -26,4 +26,9 @@ export const apps = [
     name: 'Sudoku IA',
     nameFr: 'Sudoku IA',
   },
+  {
+    slug: 'quizlounge',
+    name: 'QuizLounge',
+    nameFr: 'QuizLounge',
+  },
 ];
