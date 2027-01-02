@@ -1,0 +1,74 @@
+---
+title: Codes à usage unique
+description: Ajouter un code de double authentification (TOTP) à une entrée, le lire avec son compte à rebours, et utiliser la même entrée avec pass otp.
+sidebar:
+  order: 6
+---
+
+Une entrée peut contenir le secret d'un **code à usage unique** (TOTP, le code à 6 chiffres qui change toutes les 30 secondes). PassApplication affiche le code courant avec un compte à rebours, et range le secret dans le même fichier chiffré que le mot de passe.
+
+## Ajouter un code
+
+1. Créez ou modifiez une entrée. Sous **Mot de passe à usage unique**, cliquez sur **Ajouter…**.
+2. Remplissez le formulaire de l'une des deux façons :
+   - **Depuis un QR code** : glissez une image du QR code affiché par le site (une capture d'écran convient) sur le carré **QR Code**. Le formulaire se remplit seul.
+   - **À la main** : saisissez le **Secret** (la clé texte proposée à côté du QR code), puis vérifiez **Type** (`TOTP` pour presque tous les sites), **Hash Algorithm** (`SHA1` sauf indication contraire du site), la période en secondes (30), **Number of Digits** (6), l'**Issuer** et l'**Account**.
+3. La ligne **URL** affiche l'adresse `otpauth://` obtenue. Cliquez sur **Save**, puis enregistrez l'entrée.
+
+L'entrée indique alors **Code à usage unique configuré**. Validez l'ajout sur le site en saisissant le code affiché par l'app dans son champ de confirmation.
+
+:::caution
+Gardez le secret et le QR code privés : quiconque les a peut générer vos codes. Ne conservez pas de captures d'écran de QR codes.
+:::
+
+{/* TODO: capture otp-setup — le formulaire de mot de passe à usage unique du coffre de démo avec un secret de test (clair et sombre, EN et FR). */}
+
+## Lire le code
+
+Sélectionnez l'entrée : la section **ONE-TIME PASSWORD** affiche le code et **time-based: (expires in …s)**. Cliquez sur le code pour le copier. Un nouveau code apparaît tout seul à l'échéance.
+
+## Le format stocké
+
+Le secret est stocké sur une ligne de l'entrée, seule, sous la forme utilisée par Google Authenticator et comprise par `pass-otp` :
+
+```text
+otpauth://totp/example.org:alice?secret=JBSWY3DPEHPK3PXP&issuer=example.org
+```
+
+La ligne commence par `otpauth://` et n'a rien devant : ni `otpauth:`, ni `totp:`, ni `otp:`. Le mot de passe reste en **ligne 1**. Modifier le code dans l'app remplace toute ligne qui contient `otpauth`.
+
+## Utiliser la même entrée avec pass otp
+
+[pass-otp](https://github.com/tadfisher/pass-otp) est l'extension de `pass` pour les codes à usage unique. Elle a besoin de `oathtool` :
+
+```sh
+brew install pass-otp oath-toolkit
+```
+
+Lire le code :
+
+```sh
+pass otp Web/example.org
+pass otp -c Web/example.org
+```
+
+`-c` (`--clip`) le copie au lieu de l'afficher. Pour ajouter un code à une entrée qui a déjà son mot de passe, utilisez **`append`**, afin que le mot de passe reste en ligne 1 :
+
+```sh
+pass otp append Web/example.org
+pass otp uri -q Web/example.org
+```
+
+`append` demande l'adresse `otpauth://` (ajoutez `--secret --issuer example.org --account alice` pour ne donner que le secret). `uri -q` (`--qrcode`) affiche le QR code dans le terminal.
+
+:::caution
+N'utilisez pas `pass otp insert` pour une entrée que vous voulez lire dans l'app : il écrit l'adresse en **première ligne**, que l'app lit comme le mot de passe. Utilisez d'abord `pass insert`, puis `pass otp append`.
+:::
+
+## Quand le code ne fonctionne pas
+
+- **`pass otp` répond « OTP secret not found. »** : aucune ligne de l'entrée ne commence par `otpauth://`. Le plus souvent, une étiquette a été placée devant (`otpauth: otpauth://…` ou `totp: otpauth://…`). Retirez l'étiquette pour que la ligne commence par `otpauth://`.
+- **Le code est refusé par le site** : vérifiez l'horloge du Mac (**Réglages Système › Général › Date et heure › Régler l'heure et la date automatiquement**), ainsi que l'**algorithme**, le **nombre de chiffres** et la **période** demandés par le site.
+- **Rien n'apparaît dans l'app** : la ligne doit contenir une adresse `otpauth://totp/…?secret=…` valide, en ligne 2 ou après.
+
+Plus de détails dans le [dépannage](../../help/).

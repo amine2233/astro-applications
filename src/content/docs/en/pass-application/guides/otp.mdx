@@ -1,0 +1,74 @@
+---
+title: One-time codes
+description: Add a two-factor code (TOTP) to an entry, read it with its countdown, and use the same entry with pass otp.
+sidebar:
+  order: 6
+---
+
+An entry can hold the secret of a **one-time code** (TOTP, the 6-digit code that changes every 30 seconds). PassApplication shows the current code and a countdown, and stores the secret in the same encrypted file as the password.
+
+## Add a code
+
+1. Create or edit an entry. Under **One-time password**, click **Add…**.
+2. Fill the form in one of two ways:
+   - **From a QR code**: drag an image of the QR code that the site shows (a screenshot works) onto the **QR Code** square. The form fills itself.
+   - **By hand**: enter the **Secret** (the text key the site offers next to the QR code), then check **Type** (`TOTP` for nearly all sites), **Hash Algorithm** (`SHA1` unless the site says otherwise), the period in seconds (30), **Number of Digits** (6), the **Issuer** and the **Account**.
+3. The **URL** line shows the resulting `otpauth://` address. Click **Save**, then save the entry.
+
+The entry now reads **One-time code configured**. Add the code to the site by typing the code the app shows into the site's confirmation field.
+
+:::caution
+Keep the secret and the QR code private: anyone who has them can generate your codes. Don't keep screenshots of QR codes around.
+:::
+
+{/* TODO: capture otp-setup — the one-time password form of the demo vault with a test secret (light and dark, EN and FR). */}
+
+## Read the code
+
+Select the entry: the **ONE-TIME PASSWORD** section shows the code and **time-based: (expires in …s)**. Click the code to copy it. A new code appears on its own when the time is up.
+
+## The stored format
+
+The secret is stored as one line of the entry, alone, in the form used by Google Authenticator and understood by `pass-otp`:
+
+```text
+otpauth://totp/example.org:alice?secret=JBSWY3DPEHPK3PXP&issuer=example.org
+```
+
+The line starts with `otpauth://` and has nothing before it: no `otpauth:`, no `totp:`, no `otp:`. The password stays on **line 1**. Editing the code in the app replaces any line that contains `otpauth`.
+
+## Use the same entry with pass otp
+
+[pass-otp](https://github.com/tadfisher/pass-otp) is the extension of `pass` for one-time codes. It needs `oathtool`:
+
+```sh
+brew install pass-otp oath-toolkit
+```
+
+Read the code:
+
+```sh
+pass otp Web/example.org
+pass otp -c Web/example.org
+```
+
+`-c` (`--clip`) copies it instead of printing it. To add a code to an entry that already has its password, use **`append`**, so the password stays on line 1:
+
+```sh
+pass otp append Web/example.org
+pass otp uri -q Web/example.org
+```
+
+`append` prompts for the `otpauth://` address (add `--secret --issuer example.org --account alice` to give only the secret). `uri -q` (`--qrcode`) shows the QR code in the terminal.
+
+:::caution
+Don't use `pass otp insert` for an entry you want to read in the app: it writes the address as the **first line**, which the app reads as the password. Use `pass insert` first, then `pass otp append`.
+:::
+
+## When the code does not work
+
+- **`pass otp` says “OTP secret not found.”**: no line of the entry starts with `otpauth://`. Most often a label was put in front of it (`otpauth: otpauth://…` or `totp: otpauth://…`). Remove the label so the line starts with `otpauth://`.
+- **The code is wrong on the site**: check the Mac clock (**System Settings › General › Date & Time › Set time and date automatically**), and the **Hash Algorithm**, **digits** and **period** against what the site requires.
+- **Nothing appears in the app**: the line must contain a valid `otpauth://totp/…?secret=…` address on line 2 or after.
+
+More in [Troubleshooting](../../help/).

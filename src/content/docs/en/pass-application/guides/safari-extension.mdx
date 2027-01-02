@@ -1,0 +1,48 @@
+---
+title: Safari extension
+description: Fill a login, a password and a one-time code on the current website from Safari.
+sidebar:
+  order: 7
+---
+
+The Safari extension looks up the entry of the site you are on in PassApplication, and fills the login form for you. It talks to the app on your Mac only: nothing goes through a server.
+
+{/* TODO: capture safari-popover — the extension popover in Safari with the search field and a result of the demo vault (light and dark, EN and FR). */}
+
+## Turn it on
+
+1. Open PassApplication once, with your store and your PGP key set up.
+2. In Safari, open **Safari › Settings… › Extensions** and tick **PassApplication**.
+3. Click **Edit Websites…** and allow the extension on the sites you use (or **Always Allow on Every Website**).
+4. If the button is not in the toolbar, use **View › Customize Toolbar…** and drag it in.
+
+## Fill a login
+
+1. Open the login page of the site.
+2. Click the PassApplication button in the toolbar. The search field is already filled with the address of the site, without `www.`, so `example.org` finds `Web/example.org`.
+3. Click the entry. The extension fills the login, the password and, if the entry has one, the one-time code, then closes the popover. A short message on the page tells you what happened.
+
+What it fills:
+
+- **Login**: the first line of the entry that starts with `login:`, `username:`, `user:`, `email:` or `e-mail:`.
+- **Password**: the first line of the entry.
+- **One-time code**: generated from the `otpauth://` line, in a field that Safari or the site marks as a one-time code (or named `otp`, `2fa`, `mfa`, `token`), including codes split into one box per digit. The code is also copied to the clipboard, so you can paste it on a later page of a multi-step login.
+
+To find a different entry, type in the search field of the popover.
+
+## Good to know
+
+- PassApplication must be **running**, with your key in place. Otherwise the popover says **PassApplication is not running.** and offers a button to start it.
+- Name your entries after the domain (`Web/example.org`) so that the search finds them at once. See [Best practices](../best-practices/).
+- The extension only reads the entry you choose, when you choose it. It reads no browsing history.
+
+## If it doesn't work
+
+| What you see | What to do |
+| --- | --- |
+| The extension is not in Safari's list | Open PassApplication once, then reopen **Safari › Settings… › Extensions**. |
+| **PassApplication is not running.** | Start the app from the popover button, or from the Applications folder. |
+| **No password found.** | No entry name matches the site. Search by another word, or rename the entry after the domain. |
+| **PassApplication could not decrypt this entry. Check the PGP keys in its settings.** | Open **Settings… › PGP Keys** and run **Check Keys**. |
+| **No login field found on this page.** | Open the page that shows the login form first, then click the button again. |
+| Nothing happens on a site | Check **Edit Websites…** in Safari's extension settings: the site must be set to **Allow**. |

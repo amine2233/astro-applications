@@ -1,0 +1,48 @@
+---
+title: Extension Safari
+description: Remplir un identifiant, un mot de passe et un code à usage unique sur le site affiché dans Safari.
+sidebar:
+  order: 7
+---
+
+L'extension Safari cherche dans PassApplication l'entrée du site que vous consultez, et remplit le formulaire de connexion à votre place. Elle ne dialogue qu'avec l'app sur votre Mac : rien ne passe par un serveur.
+
+{/* TODO: capture safari-popover — la fenêtre de l'extension dans Safari avec le champ de recherche et un résultat du coffre de démo (clair et sombre, EN et FR). */}
+
+## L'activer
+
+1. Ouvrez PassApplication une fois, avec votre store et votre clé PGP configurés.
+2. Dans Safari, ouvrez **Safari › Réglages… › Extensions** et cochez **PassApplication**.
+3. Cliquez sur **Modifier les sites web…** et autorisez l'extension sur les sites que vous utilisez (ou **Toujours autoriser sur tous les sites web**).
+4. Si le bouton n'est pas dans la barre d'outils, utilisez **Présentation › Personnaliser la barre d'outils…** et faites-le glisser.
+
+## Remplir une connexion
+
+1. Ouvrez la page de connexion du site.
+2. Cliquez sur le bouton PassApplication de la barre d'outils. Le champ de recherche est déjà rempli avec l'adresse du site, sans `www.` : `example.org` trouve donc `Web/example.org`.
+3. Cliquez sur l'entrée. L'extension remplit l'identifiant, le mot de passe et, si l'entrée en a un, le code à usage unique, puis ferme la fenêtre. Un court message sur la page indique ce qui s'est passé.
+
+Ce qu'elle remplit :
+
+- **Identifiant** : la première ligne de l'entrée qui commence par `login:`, `username:`, `user:`, `email:` ou `e-mail:`.
+- **Mot de passe** : la première ligne de l'entrée.
+- **Code à usage unique** : généré à partir de la ligne `otpauth://`, dans un champ que Safari ou le site désigne comme code à usage unique (ou nommé `otp`, `2fa`, `mfa`, `token`), y compris les codes répartis en une case par chiffre. Le code est aussi copié dans le presse-papiers, pour le coller sur une page suivante d'une connexion en plusieurs étapes.
+
+Pour trouver une autre entrée, tapez dans le champ de recherche de la fenêtre.
+
+## Bon à savoir
+
+- PassApplication doit être **ouverte**, avec votre clé en place. Sinon la fenêtre indique **PassApplication is not running.** et propose un bouton pour la lancer.
+- Nommez vos entrées d'après le domaine (`Web/example.org`) pour que la recherche les trouve tout de suite. Voir [Bonnes pratiques](../best-practices/).
+- L'extension ne lit que l'entrée que vous choisissez, au moment où vous la choisissez. Elle ne lit pas l'historique de navigation.
+
+## En cas de problème
+
+| Ce que vous voyez | Que faire |
+| --- | --- |
+| L'extension n'est pas dans la liste de Safari | Ouvrez PassApplication une fois, puis rouvrez **Safari › Réglages… › Extensions**. |
+| **PassApplication is not running.** | Lancez l'app avec le bouton de la fenêtre, ou depuis le dossier Applications. |
+| **No password found.** | Aucun nom d'entrée ne correspond au site. Cherchez avec un autre mot, ou renommez l'entrée d'après le domaine. |
+| **PassApplication could not decrypt this entry. Check the PGP keys in its settings.** | Ouvrez **Réglages… › Clés PGP** et lancez **Vérifier les clés**. |
+| **No login field found on this page.** | Ouvrez d'abord la page qui affiche le formulaire de connexion, puis cliquez de nouveau sur le bouton. |
+| Rien ne se passe sur un site | Vérifiez **Modifier les sites web…** dans les réglages de l'extension de Safari : le site doit être sur **Autoriser**. |

@@ -1,31 +1,63 @@
 ---
 title: Prise en main
-description: Configurer PassApplication avec votre store pass et votre clé PGP.
+description: Installer PassApplication, configurer votre clé PGP et votre store pass, puis utiliser votre premier mot de passe.
 sidebar:
   order: 1
 ---
 
+import AppShot from '../../../../components/AppShot.astro';
+
+PassApplication a besoin de trois choses : une **paire de clés PGP**, un **password-store** (un dossier `pass`, ou un dépôt git vide pour en démarrer un) et un Mac sous **macOS 15 ou plus récent**.
+
+## Installer
+
+- **Mac App Store** (recommandé) : cherchez **PassApplication** et cliquez sur **Obtenir**. Les mises à jour arrivent par l'App Store.
+- **Build notarisé** : pour une utilisation hors App Store. Glissez **PassApplication** dans votre dossier **Applications** et ouvrez-la. macOS vérifie la notarisation Apple au premier lancement.
+
+## Premier lancement
+
+Au premier lancement, la fenêtre affiche **Configurez votre password-store** : choisissez le dossier d'un store existant, ou clonez-le depuis son dépôt git. Donnez d'abord votre clé à l'app.
+
+<AppShot name="main" locale="fr" alt="La fenêtre de PassApplication une fois un store ouvert : les dossiers du store dans la barre latérale." caption="Une fois votre store ouvert, ses dossiers et ses entrées remplissent la barre latérale." />
+
+{/* TODO: capture first-launch — la fenêtre « Configurez votre password-store » d'une installation neuve (clair et sombre, EN et FR). */}
+
 ## 1. Ajouter votre clé PGP
 
-Ouvrez **PassApplication › Réglages… › Clés PGP** et importez votre fichier de clé armuré (`.asc`), ou collez-le :
+Ouvrez **PassApplication › Réglages… › Clés PGP** et importez vos fichiers de clé armurés (`.asc`), ou collez-les :
 
 ```sh
-gpg --export --armor vous@example.com > public.asc
-gpg --export-secret-keys --armor vous@example.com > private.asc
+gpg --armor --export vous@example.org > public.asc
+gpg --armor --export-secret-keys vous@example.org > private.asc
 ```
 
-Saisissez la phrase secrète de la clé privée, puis cliquez sur **Vérifier les clés**. La clé privée et la phrase secrète sont conservées dans le trousseau de votre Mac.
+Saisissez la phrase secrète de la clé privée, puis cliquez sur **Vérifier les clés**. La clé privée et la phrase secrète sont conservées dans le trousseau de votre Mac. Pas encore de clé ? Suivez [Clés PGP](../guides/gpg-keys/) : création, sauvegarde, import.
+
+:::danger
+Ne partagez jamais `private.asc`. Supprimez-le une fois la clé importée, et gardez votre unique copie dans votre sauvegarde hors ligne.
+:::
 
 ## 2. Ouvrir ou cloner votre store
 
-Au premier lancement, ou dans **Réglages… › Store** :
+Dans la fenêtre du premier lancement, ou dans **Réglages… › Store** :
 
-- **Choisir un dossier…** ouvre un store existant (le dossier qui contient `.gpg-id`).
-- **Cloner…** clone le dépôt git de votre store dans un dossier vide. Pour un dépôt privé, renseignez d'abord un identifiant et un jeton d'accès (HTTPS) ou une clé SSH dans **Réglages… › Git**.
+- **Choisir un dossier…** ouvre un store existant, le dossier qui contient `.gpg-id`.
+- **Cloner un password-store** clone le dépôt git de votre store dans un dossier vide, en trois étapes : l'URL du dépôt, la connexion (**Public**, **Jeton d'accès** ou **Clé SSH**) et le dossier. Pour un dépôt privé, préparez un [jeton d'accès](../guides/access-tokens/) ou une [clé SSH](../guides/git/#3-sauthentifier-avec-une-clé-ssh-dédiée).
+
+<AppShot name="settings-store" locale="fr" alt="Les réglages Store : le dossier du password-store et la première étape du formulaire de clonage, l'URL du dépôt." caption="Réglages › Store : choisir un dossier ou cloner un dépôt." />
+
+Pas encore de store ? Créez-en un avec `pass init <EMPREINTE>` et `pass git init`, voir [Synchronisation git](../guides/git/).
 
 ## 3. Utiliser vos mots de passe
 
-- Sélectionnez une entrée pour voir l'identifiant, l'URL, les notes et le code à usage unique.
-- Copiez le mot de passe : il est effacé du presse-papiers après quelques secondes.
-- **⌘N** crée une entrée, avec un mot de passe généré.
-- **Git › Pull** et **Git › Push** synchronisent avec votre dépôt. Chaque modification est commitée pour vous.
+- Sélectionnez une entrée pour voir son nom d'utilisateur, ses champs et son code à usage unique. Cliquez sur l'œil pour afficher le mot de passe.
+- Copiez le mot de passe : il est effacé du presse-papiers après environ 10 secondes.
+- **⌘N** crée une entrée, avec un mot de passe généré. **⌘F** recherche.
+- **Git › Pull** et **Git › Push** (**⌘P** et **⇧⌘P**) synchronisent avec votre dépôt. Chaque modification est commitée pour vous.
+
+## Pour aller plus loin
+
+- [Mots de passe](../guides/passwords/) : créer, remplacer, rechercher, copier.
+- [Codes à usage unique](../guides/otp/) et [extension Safari](../guides/safari-extension/).
+- [Bonnes pratiques](../guides/best-practices/) : mots de passe uniques, arborescence, partage, sauvegardes.
+- [Aide & support](../help/) si quelque chose ne fonctionne pas.
