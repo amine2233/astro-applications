@@ -1,0 +1,63 @@
+---
+title: Getting started
+description: Install PassApplication, set up your PGP key and your pass store, and use your first password.
+sidebar:
+  order: 1
+---
+
+import AppShot from '../../../../components/AppShot.astro';
+
+PassApplication needs three things: a **PGP key pair**, a **password store** (a `pass` folder, or an empty git repository to start one), and a Mac with **macOS 15 or later**.
+
+## Install
+
+- **Mac App Store** (recommended): search for **PassApplication** and click **Get**. Updates arrive through the App Store.
+- **Notarized build**: for use outside the App Store. Drag **PassApplication** to your **Applications** folder and open it. macOS checks the Apple notarization on first launch.
+
+## First launch
+
+On first launch, the window reads **Set up your password store**: choose the folder of an existing store, or clone it from its git repository. Before that, give the app your key.
+
+<AppShot name="main" locale="en" alt="The PassApplication window once a store is open: the folders of the store in the sidebar." caption="Once your store is open, its folders and entries fill the sidebar." />
+
+{/* TODO: capture first-launch — the « Set up your password store » window of a fresh install (light and dark, EN and FR). */}
+
+## 1. Add your PGP key
+
+Open **PassApplication › Settings… › PGP Keys** and import your armored key files (`.asc`), or paste them:
+
+```sh
+gpg --armor --export you@example.org > public.asc
+gpg --armor --export-secret-keys you@example.org > private.asc
+```
+
+Type the passphrase of the private key, then click **Check Keys**. The private key and the passphrase are kept in the keychain of your Mac. No key yet? Follow [PGP keys](../guides/gpg-keys/): creation, backup, import.
+
+:::danger
+Never share `private.asc`. Delete it once the key is imported, and keep your only copy in your offline backup.
+:::
+
+## 2. Open or clone your store
+
+In the window of first launch, or in **Settings… › Store**:
+
+- **Choose Folder…** picks an existing store, the folder that contains `.gpg-id`.
+- **Clone a password store** clones your store's git repository into an empty folder, in three steps: the repository URL, how to sign in (**Public**, **Access token** or **SSH key**), and the folder. For a private repository, prepare an [access token](../guides/access-tokens/) or an [SSH key](../guides/git/#3-authenticate-with-a-dedicated-ssh-key).
+
+<AppShot name="settings-store" locale="en" alt="The Store settings: the password store folder and the first step of the clone form, the repository URL." caption="Settings › Store: choose a folder or clone a repository." />
+
+No store yet? Create one with `pass init <FINGERPRINT>` and `pass git init`, see [Git sync](../guides/git/).
+
+## 3. Use your passwords
+
+- Select an entry to see its username, fields and one-time code. Click the eye to show the password.
+- Copy the password: it is cleared from the clipboard after about 10 seconds.
+- **⌘N** creates an entry, with a generated password. **⌘F** searches.
+- **Git › Pull** and **Git › Push** (**⌘P** and **⇧⌘P**) sync with your repository. Each change is committed for you.
+
+## Next steps
+
+- [Passwords](../guides/passwords/): create, replace, search, copy.
+- [One-time codes](../guides/otp/) and the [Safari extension](../guides/safari-extension/).
+- [Best practices](../guides/best-practices/): unique passwords, structure, sharing, backups.
+- [Help & support](../help/) if something does not work.

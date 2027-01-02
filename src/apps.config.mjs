@@ -35,5 +35,25 @@ export const apps = [
     slug: 'pass-application',
     name: 'PassApplication',
     nameFr: 'PassApplication',
+    // Explicit sidebar: the app has guides and reference sections besides the standard pages.
+    sidebar: [
+      { slug: 'pass-application' },
+      { slug: 'pass-application/usage' },
+      {
+        label: 'Guides',
+        translations: { fr: 'Guides' },
+        items: [{ autogenerate: { directory: 'pass-application/guides' } }],
+      },
+      {
+        label: 'Reference',
+        translations: { fr: 'Référence' },
+        items: [{ autogenerate: { directory: 'pass-application/reference' } }],
+      },
+      { slug: 'pass-application/help' },
+      { slug: 'pass-application/privacy' },
+      { slug: 'pass-application/eula' },
+      { slug: 'pass-application/license' },
+      { slug: 'pass-application/about' },
+    ],
   },
 ];

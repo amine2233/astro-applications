@@ -20,6 +20,15 @@ appVersion: "1.0"
 - **App lock** with a passcode and Touch ID.
 - **Safari extension** to fill a password on the current site.
 
+## Guides
+
+- [PGP keys](./guides/gpg-keys/): create, back up, import, extend, replace.
+- [Git sync](./guides/git/): a private repository, a dedicated SSH key, conflicts.
+- [Access tokens](./guides/access-tokens/): GitLab and GitHub tokens with minimal rights.
+- [Best practices](./guides/best-practices/): unique passwords, structure, sharing, backups, compatibility.
+- [Passwords](./guides/passwords/), [One-time codes](./guides/otp/) and the [Safari extension](./guides/safari-extension/).
+- Reference: [entry format](./reference/entry-format/), [store structure](./reference/store-structure/), [keyboard shortcuts](./reference/keyboard-shortcuts/), [settings](./reference/settings/).
+
 ## Links
 
 - [Getting started](./usage/)

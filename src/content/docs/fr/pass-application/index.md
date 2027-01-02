@@ -20,6 +20,15 @@ appVersion: "1.0"
 - **Verrouillage de l'app** par code et Touch ID.
 - **Extension Safari** pour remplir le mot de passe du site ouvert.
 
+## Guides
+
+- [Clés PGP](./guides/gpg-keys/) : créer, sauvegarder, importer, prolonger, remplacer.
+- [Synchronisation git](./guides/git/) : un dépôt privé, une clé SSH dédiée, les conflits.
+- [Jetons d'accès](./guides/access-tokens/) : jetons GitLab et GitHub aux droits minimaux.
+- [Bonnes pratiques](./guides/best-practices/) : mots de passe uniques, arborescence, partage, sauvegardes, compatibilité.
+- [Mots de passe](./guides/passwords/), [codes à usage unique](./guides/otp/) et [extension Safari](./guides/safari-extension/).
+- Référence : [format d'une entrée](./reference/entry-format/), [structure du store](./reference/store-structure/), [raccourcis clavier](./reference/keyboard-shortcuts/), [réglages](./reference/settings/).
+
 ## Liens
 
 - [Prise en main](./usage/)

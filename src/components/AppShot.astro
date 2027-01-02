@@ -1,0 +1,31 @@
+---
+// A screenshot of the app with a light and a dark variant, shown according to the site theme.
+// Files live in src/assets/pass-application/ and are named `<name>-<light|dark>-<en|fr>.png`.
+import { Image } from 'astro:assets';
+
+interface Props {
+  name: string;
+  locale: 'en' | 'fr';
+  alt: string;
+  caption?: string;
+  width?: number;
+}
+
+const { name, locale, alt, caption, width = 1000 } = Astro.props;
+const shots = import.meta.glob<{ default: ImageMetadata }>('/src/assets/pass-application/*.png', {
+  eager: true,
+});
+const find = (theme: 'light' | 'dark') => shots[`/src/assets/pass-application/${name}-${theme}-${locale}.png`]?.default;
+const light = find('light');
+const dark = find('dark');
+
+if (!light && !dark) {
+  throw new Error(`AppShot: no screenshot named "${name}" for locale "${locale}" in src/assets/pass-application/`);
+}
+---
+
+<figure class="app-shot">
+  {light && <Image class={dark ? 'only-light' : ''} src={light} alt={alt} width={width} loading="lazy" />}
+  {dark && <Image class={light ? 'only-dark' : ''} src={dark} alt={alt} width={width} loading="lazy" />}
+  {caption && <figcaption>{caption}</figcaption>}
+</figure>
