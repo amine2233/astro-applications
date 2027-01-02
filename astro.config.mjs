@@ -34,7 +34,7 @@ export default defineConfig({
           apps.map((app) => ({
             label: { en: app.name, fr: app.nameFr ?? app.name },
             link: `/${app.slug}/`,
-            items: [{ autogenerate: { directory: app.slug } }],
+            items: app.sidebar ?? [{ autogenerate: { directory: app.slug } }],
           })),
         ),
       ],
